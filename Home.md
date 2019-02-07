@@ -19,6 +19,7 @@ To start learning about the features of this mod, start with the [Overview page]
 This repo would not be as good without the help of the following people who helped with the original Auto-Legality-Mod repo
 - IV to PID conversion code taken [RNGReporter](https://github.com/Admiral-Fish/RNGReporter) by [Admiral-Fish](https://github.com/Admiral-Fish) which is under the GNU General Public License v2.0.
 - [chenzw95](https://github.com/chenzw95) for helping with the continuous integration
+- [ZetaDesigns](https://github.com/ZetaDesigns) for helping me with the trainerdata generator.
 - My good friend TORNADO for helping me with Test Cases
 - Speed Improvement ideas by [Bernardo Giordano](https://github.com/BernardoGiordano)
 - [Project Pokémon](https://github.com/projectpokemon/) for their Event Gallery
