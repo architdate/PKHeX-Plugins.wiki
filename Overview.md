@@ -1,5 +1,5 @@
 **Getting Started**
-- Installation
+- [Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installation)
 - Feature Overview
 - FAQ
 
