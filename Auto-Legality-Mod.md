@@ -49,6 +49,10 @@ SubRegion:Alberta
 - Country, SubRegion and 3DSRegion have to be spelt exactly as one of the options on PKHeX. Any spelling errors WILL fail.
 - To ensure proper legality in regards to Country, SubRegion and 3DSRegion, make sure that the SubRegion actually belongs to the Country, and the Country actually lies in the 3DSRegion.
 
+### Automatic Trainer Data Creation:
+- You can generate your own `trainerdata.txt` file from this website: https://architdate.github.io/trainerdata/
+**Credits go to [Zeta](https://github.com/ZetaDesigns) for helping me with the code as well as the frontend of this website**
+
 ### Trainer Data JSON:
 - Used to create trainerdata for different games
 - Create a new JSON file called `trainerdata.json`
