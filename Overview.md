@@ -4,7 +4,7 @@
 - FAQ
 
 **Features**
-- Auto Legality Mod
+- [Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Auto-Legality-Mod)
 - Export Box To Showdown
 - Export QR Codes
 - Legalize Pokemon / Legalize Box
