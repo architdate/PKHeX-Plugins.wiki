@@ -1,78 +1,31 @@
 ## Introduction
-Auto Legality is the core feature of this mod. The agenda of this feature is to make genning as easy as possible for the layman user by automatically legalizing any sort of Pokemon Showdown set which can be made easily on [this website](https://play.pokemonshowdown.com/teambuilder). A further detailed explanation of the features is given below.
+Auto Legality is the core feature of this mod. The agenda of this feature is to make genning as easy as possible for the layman user by automatically legalizing any sort of Pokémon Showdown set which can be made easily on [this website](https://play.pokemonshowdown.com/teambuilder). A further detailed explanation of the features is given below.
 
 ### Usage:
 
-- **Single Pokemon** : To legalize a single pokemon set, select the showdown set for that pokemon, Go to `Tools` then `Auto Legality Mod` and then `Import with Auto-Legality Mod`. This will ask for a confirmation, just like importing a showdown set regularly. Once confirmed, it will generate a legalized Pokemon set for you. There is also a shortcut to do the following: After selecting the showdown set, click `Ctrl + I`
+- **Single Pokémon** : To legalize a single Pokémon set, select the showdown set for that Pokémon, Go to `Tools` then `Auto Legality Mod` and then `Import with Auto-Legality Mod`. This will ask for a confirmation, just like importing a showdown set regularly. Once confirmed, it will generate a legalized Pokémon set for you. There is also a shortcut to do the following: After selecting the showdown set, click `Ctrl + I`
 
-- **Multiple Pokemon (Upto 30 at a time)** : Copy a team or a box of Showdown pokemon sets. Make sure that your current active box in PKHeX has enough space to accomodate the number of Pokemon selected. 
+- **Multiple Pokémon** : Copy a team or more of Showdown Pokémon sets. Make sure that your current active box in PKHeX has enough space to accommodate the number of Pokemon selected. 
 
-Now if you want the Pokemon in the box to be replaced with your new selected sets: Use the shortcut `Ctrl + I` as before. Alternatively you can click `Ctrl` while clicking `Import with Auto-Legality Mod`. A confirmation will NOT be asked in the case of multiple Pokemon, and the first n slots of the currently active box will be filled. (Here n is the number of Pokemon selected/copied in the clipboard)
+Now if you want the Pokémon in the box to be replaced with your new selected sets: Use the shortcut `Ctrl + I` as before. Alternatively you can click `Ctrl` while clicking `Import with Auto-Legality Mod`. A confirmation will NOT be asked in the case of multiple Pokémon, and the first n slots of the currently active box will be filled. (Here n is the number of Pokémon selected/copied in the clipboard)
 
-However if you would like the Multiple pokemon paste to just fill up empty spaces within the box, you can do that too! Just click `Import with Auto-Legality Mod` normally from the `Tools > Auto Legality Mod` menu and it will fill up the empty spaces only and not erase your current Pokemon. No confirmation will be asked for as stated before.
+However if you would like the Multiple Pokémon paste to just fill up empty spaces within the box, you can do that too! Just click `Import with Auto-Legality Mod` normally from the `Tools > Auto Legality Mod` menu and it will fill up the empty spaces only and not erase your current Pokémon. No confirmation will be asked for as stated before.
 
 - **Importing from a text file** : You can import Showdown sets stored in a `.txt` file as well. A dialogue box asking for the text file will trigger if there are no contents in the clipboard / if the contents in the clipboard do not correspond to a Showdown Set. Alternatively, you can trigger the dialogue box by clicking `Shift` while clicking `Import with Auto-Legality Mod` or using the shortcut `Ctrl + Shift + I`
 
 ### Function List:
 
-- All Pokemon sets are legalized automatically from any game (atleast I am unaware of any that are not legalized)
-- TID, SID, OT, Region, Sub Region, 3DS Region, Gender are all customizable and can be set to be automatically be read from the save file. Refer to `trainerdata.txt` features below
+- All Pokemon sets are legalized automatically from any game (at least I am unaware of any that are not legalized)
+- A Pokémon's Trainer details can be pulled from a valid pool of trainer data. Refer to the `Trainer Data` section for more details.
 - Happiness is dynamically allocated to 0 in case of Frustration and 255 in case of Return for maximum base power of the respective moves.
 - The Marking is automatically done. Markings are based on IV spreads (Also now implemented in PKHeX base code)
-- Female gender is assigned by default unless specified in the Showdown Set to have the least maximum likelyhood of being attracted by Pokemon who carry attract (higher female ratio statistically)
-- IV's are smartly hypertrained. (0 IV and 1 IV stats are not hypertrained because of intentional IVing. Anything above that is hypertrained)
-- Previous Generation of Pokemon (Gen 3, Gen 4 and Gen 5) automatically get PIDIV combos assigned to them to satisfy their nature and their hidden power. The IVs are then hypertrained if needed automatically.
-- Ingame encounters of Pokemon and PKHeX inbuilt mystery gifts are given priority over external events to reduce the dependancy on wondercard files as much as possible
+- Female gender is assigned by default unless specified in the Showdown Set to have the least maximum likelihood of being attracted by Pokémon who carry attract (higher female ratio statistically)
+- IV's are smartly Hyper Trained: 0 IV and 1 IV stats are not Hyper Trained because of intentional IVing.
+- Previous Generation of Pokémon (Gen 3, Gen 4 and Gen 5) automatically get PIDIV combos assigned to them to satisfy their nature and their hidden power. The IVs are then Hyper Trained automatically (if appropriate).
 - The priority of the games used for legality is in the descending order in which games are released.
-- In the occasion that there is no possible Ingame encounter for the Showdown Set, it checks for possible events that can generate a legal Pokemon from the `mgdb` folder in the same directory. If it finds such an event, it will automatically generate a legal Pokemon using that event and the provided Showdown Set.
 
 ## Trainer Data
 
 ### Introduction to this feature:
 
-This is an optional `.txt` file that is to be kept in the same directory as the PKHeX executable. This allows you to change preferences of TID, SID, OT, Region, Sub Region, 3DS Region and Gender of your trainer when automatically genning the Pokemon. Start off by creating a file called `trainerdata.txt` in the same folder as your PKHeX
-
-### Usage:
-
-- If you would like the Pokemon to be generated from your save file data, then open `trainerdata.txt` and write `auto` in it. Save the file and you are good to go!
-- If you would want specific details to be used, then follow the following format in `trainerdata.txt`:
-```
-TID:12345
-SID:54321
-OT:PKHeX
-Gender:M
-Country:Canada
-SubRegion:Alberta
-3DSRegion:Americas (NA/SA)
-```
-- Gender can be specified as `M` or `F` or `Male` or `Female`
-- Country, SubRegion and 3DSRegion have to be spelt exactly as one of the options on PKHeX. Any spelling errors WILL fail.
-- To ensure proper legality in regards to Country, SubRegion and 3DSRegion, make sure that the SubRegion actually belongs to the Country, and the Country actually lies in the 3DSRegion.
-
-### Automatic Trainer Data Creation:
-- You can generate your own `trainerdata.txt` file from this website: https://architdate.github.io/trainerdata/
-**Credits go to [Zeta](https://github.com/ZetaDesigns) for helping me with the code as well as the frontend of this website**
-
-### Trainer Data JSON:
-- Used to create trainerdata for different games
-- Create a new JSON file called `trainerdata.json`
-- Write the json file in the following format:
-```
-{
-    <Game ID string>: {
-        "TID":"",
-        "SID":"",
-        "OT":"",
-        "Gender":"",
-        "Country":"",
-        "SubRegion":"",
-        "3DSRegion":""
-    }
-}
-```
-
-### Features:
-
-- If you have auto on the first line of the file and then the specific details after that, then it will use the specific details as a fallback mechanism incase auto fails.
-- Alternatively there is a preset for the OT, TID, SID, Gender, and Location already coded inside with my own details. So even if you do not use `trainerdata.txt`, I have got you covered :]
-- The code smartly reads the file. Different order within the format should not matter anymore.
+This is an optional `trainers` folder that is to be kept in the same directory as the PKHeX executable. To add to the trainer database, export a PKM that originated from that trainer and put it in the `trainers` folder. When a new Pokémon is generated, the database will retrieve a possible trainer and apply all trainer properties as if the new Pokémon was legally obtained by that trainer.
