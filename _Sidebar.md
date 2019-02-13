@@ -15,7 +15,3 @@
 * [[PGL Rental Team Genning]]
 * [[Smogon Genning]]
 * [[URL Genning]]
-
----
-
-[**Overview**](https://github.com/architdate/PKHeX-Plugins/wiki/Overview)
