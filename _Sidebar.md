@@ -1,6 +1,5 @@
 **Getting Started**
 * [[Installation]]
-* [[Feature Overview]]
 * [[FAQ]]
 
 ---
