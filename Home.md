@@ -4,7 +4,7 @@ This Wiki details the usage of these PKHeX-Plugins. These PKHeX plugins are inte
 
 ## Building & Usage
 
-Refer to the readme for more information.
+Refer to the readme and [[Installation]] notes for more information.
 
 ## Credits
 
