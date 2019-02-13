@@ -1,5 +1,6 @@
 **Getting Started**
 * [[Installation]]
+* [[Automatic Legality]]
 * [[FAQ]]
 
 ---
