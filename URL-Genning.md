@@ -1,1 +1,1 @@
-placeholder
+Grabs `ShowdownSet` data from a pastebin/teampast.es link and generates `PKM` data for each set.
