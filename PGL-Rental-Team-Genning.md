@@ -1,1 +1,1 @@
-placeholder
+Grabs team data from PGL and generates PKM data for each entry.
