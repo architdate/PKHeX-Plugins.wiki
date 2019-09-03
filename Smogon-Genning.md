@@ -1,1 +1,1 @@
-placeholder
+Generates a PKM for every set listed on Smogon's site for a given species/form.
