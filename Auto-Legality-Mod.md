@@ -9,3 +9,16 @@ If you want the Pokémon in the box to be replaced with your new selected sets: 
 If you would like the Multiple Pokémon paste to just fill up empty spaces within the box, you can do that too! Just click `Import with Auto-Legality Mod` normally from the `Tools > Auto Legality Mod` menu and it will fill up the empty spaces only and not erase your current Pokémon. No confirmation will be asked for as stated before.
 
 - **Importing from a text file** : You can import Showdown sets stored in a `.txt` file as well. A dialogue box asking for the text file will trigger if there are no contents in the clipboard / if the contents in the clipboard do not correspond to a Showdown Set. Alternatively, you can trigger the dialogue box by clicking `Shift` while clicking `Import with Auto-Legality Mod` or using the shortcut `Ctrl + Shift + I`
+
+![]()
+
+### Features (can be toggled via Plugin Settings):
+
+- **Automatic Trainer Data:**  Make a folder called `trainers` in the same directory as PKHeX then drag a pokémon file that includes your TID, SID, Gender, and OT. You can create multiple files for each game’s trainer data. If trainer data is not present for the specific game, it will try it's best to choose from the trainers available to it.
+
+- **Automatic Ribbons:** When importing sets into PKHeX, all available legal Ribbons will be added to said pokemon.
+
+- **Automatic Matching Pokeballs:** A custom pokéball will be applied for each pokémon imported, based on the color data of said pokémon. This will work even on shiny pokemon.
+
+- **Automatic Markings:** Markings will be applied wherever possible for the Pokemon. These markings are based on IVs and do not take hypertraining into account.
+
