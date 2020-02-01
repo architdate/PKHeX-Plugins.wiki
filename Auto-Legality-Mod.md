@@ -10,7 +10,9 @@ If you would like the Multiple Pokémon paste to just fill up empty spaces withi
 
 - **Importing from a text file** : You can import Showdown sets stored in a `.txt` file as well. A dialogue box asking for the text file will trigger if there are no contents in the clipboard / if the contents in the clipboard do not correspond to a Showdown Set. Alternatively, you can trigger the dialogue box by clicking `Shift` while clicking `Import with Auto-Legality Mod` or using the shortcut `Ctrl + Shift + I`
 
-![]()
+### Usage GIF:
+
+![](https://i.imgur.com/p9jPhzy.gif)
 
 ### Features (can be toggled via Plugin Settings):
 
