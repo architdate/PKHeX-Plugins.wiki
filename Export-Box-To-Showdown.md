@@ -2,4 +2,4 @@ This feature copies the showdown sets of your current box into your clipboard. T
 
 **Usage GIF:**
 
-![]()
+![](https://i.imgur.com/M8xJTaq.gif)
