@@ -15,3 +15,4 @@
 * [[PGL Rental Team Genning]]
 * [[Smogon Genning]]
 * [[URL Genning]]
+* [[LiveHeX]]
