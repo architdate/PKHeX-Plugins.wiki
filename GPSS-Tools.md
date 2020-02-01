@@ -1,0 +1,2 @@
+- **Upload to GPSS:** Uploads the currently viewed pokémon to the GPSS - a GTS managed by the FlagBrew team.
+- **Import from GPSS URL:** Sets the currently editing pokémon from a copied URL from the GPSS. Said URL should look something like https://flagbrew.org/gpss/view/7086868751.
