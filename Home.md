@@ -24,4 +24,5 @@ This repo would not be as good without the help of the following people who help
 - kwsch for the original PKHeX repository and with plugin structures.
 - [Rino6357](https://github.com/Rino6357) and [crzyc](https://github.com/crzyc) for creating a comprehensive tutorial for AutoLegalityMod which helped write this wiki
 - [olliz0r](https://github.com/olliz0r) for sys-botbase which is necessary for LiveHeX to work
+- [Lusamine](https://github.com/Lusamine) for all their help with stress testing the code with wacky sets
 - All the other users who have helped improve this via GitHub issues 
