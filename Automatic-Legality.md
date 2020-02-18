@@ -8,6 +8,8 @@ A Pokémon's Trainer details can be pulled from a valid pool of trainer data. Re
 ## Trainer Data
 When generating a Pokémon, the program will look for a possible Trainer that can legally obtain the encounter and apply the matched Trainer's data (TID/SID/OT/Gender, etc) to the resulting Pokémon. To provide trainer data to the program's search database, create a `trainers` folder in the same directory as the PKHeX executable. To add to the trainer database, export a PKM that originated from that trainer and put it in the `trainers` folder.
 
+Note: Trainer data is version specific. Due to how the encounters are generated, it is suggested to have trainer data for each version your generated encounters may originate from.
+
 ## Generating
 * Friendship is dynamically allocated to 0 in case of Frustration and 255 in case of Return for maximum base power of the respective moves.
 * Stat Markings are automatically assigned. Markings are set based on the current IV spread; this mod's marking logic differs from PKHeX's base logic.
