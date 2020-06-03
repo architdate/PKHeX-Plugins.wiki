@@ -18,4 +18,4 @@ Use the following steps to download the latest bleeding edge build:
 
 ![Bleeding Edge Builds](https://i.imgur.com/2Yo6TdA.png)
 
-- You can also assign yourself the BuildUpdates role to get notified for all bleeding edge builds. Just use the command !toggleupdates in the #bot-commands-and-testing channel
+- You can also assign yourself the BuildUpdates role to get notified for all bleeding edge builds. Just use the command !toggleupdates in the #bot-testing channel
