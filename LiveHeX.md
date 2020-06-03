@@ -7,9 +7,9 @@ LiveHeX needs the [sys-botbase](https://github.com/olliz0r/sys-botbase) sysmodul
 It also needs you to be connected to some network so that the PC can communicate with the switch wirelessly.
 
 ### LiveHeX UI:
-![](https://i.imgur.com/MRCihd6.png)
+![](https://user-images.githubusercontent.com/30205550/83700141-a4cc0680-a5cb-11ea-857f-6f3eaab1727f.png)
 
-The box at the top is where you enter your IP address. The port for sys-botbase should always be 6000. However, editing is allowed incase the port is changed in the future.
+The box at the top is where you enter your IP address. The port for sys-botbase should always be 6000. However, editing is allowed in case the port is changed in the future.
 
 **Read on Change Box:** Reads the box from the switch when you change boxes in PKHeX. Disabling this will stop mirroring the boxes on the switch when you switch boxes in PKHeX.
 
