@@ -10,9 +10,9 @@ PKHeX Plugins add additional utilities to [PKHeX](https://github.com/kwsch/pkhex
 
 Individual features and more are described on in more detail. See the sidebar for the list.
 
-## Building / Usage
+## Building  
 
-Refer to the readme and [[Installation]] notes for more information.
+Refer to the [README.md](https://github.com/architdate/PKHeX-Plugins#about) for how to build the project yourself.
 
 ## Credits
 
