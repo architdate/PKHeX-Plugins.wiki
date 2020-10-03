@@ -1,19 +1,22 @@
 ## Introduction
-Auto Legality is the core feature of this mod. The agenda of this feature is to make editing a Pokémon as easy as possible by automatically legalizing Pokémon Showdown sets which can be made easily on [Pokémon Showdown's website](https://play.pokemonshowdown.com/teambuilder).
+Auto Legality is the core feature of this mod. It automatically creates and legalizes a Pokémon based on valid Pokémon Showdown sets which can be made on [Pokémon Showdown's website](https://play.pokemonshowdown.com/teambuilder). 
 
-All Pokemon sets are legalized automatically by regenerating a compatible encounter from any game, then applying the Showdown Set's data along with other minor value updates.
+All values of the Showdown set must be legal for the mod to find a compatible encounter from a Pokémon game. Once an encounter is identified, extra data is added to the provided Showdown Set's data to create a complete, legal Pokémon.
 
-A Pokémon's Trainer details can be pulled from a valid pool of trainer data. Refer to the `Trainer Data` section for more details.
+A Pokémon's trainer details (OT and TID) can be pulled from a directory of trainer data.
 
 ## Trainer Data
-When generating a Pokémon, the program will look for a possible Trainer that can legally obtain the encounter and apply the matched Trainer's data (TID/SID/OT/Gender, etc) to the resulting Pokémon. To provide trainer data to the program's search database, create a `trainers` folder in the same directory as the PKHeX executable. To add to the trainer database, export a PKM that originated from that trainer and put it in the `trainers` folder.
+Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
+1. Create a `trainers` folder in the same folder as PKHeX.exe.
+1. Place Pokémon files (e.g. pk8, pk7, etc.) that have the desired trainer data in this folder.
+1. Ensure that `Tools > Auto Legality Mod > Plugin Settings > UseTrainerData` is enabled.
 
-Note: Trainer data is version specific. Due to how the encounters are generated, it is suggested to have trainer data for each version your generated encounters may originate from.
+Note: Trainer data is game version specific. You will need to add a Pokémon from every game that an encounter might come from.
 
 ## Generating
-* Friendship is dynamically allocated to 0 in case of Frustration and 255 in case of Return for maximum base power of the respective moves.
-* Stat Markings are automatically assigned. Markings are set based on the current IV spread; this mod's marking logic differs from PKHeX's base logic.
-* Female gender is assigned by default unless specified in the Showdown Set to have the least maximum likelihood of being attracted by Pokémon who carry attract (higher female ratio statistically)
-* IV's are smartly Hyper Trained: 0 IV and 1 IV stats are not Hyper Trained because of intentional IVing.
-* Previous Generation of Pokémon (Gen 3, Gen 4 and Gen 5) automatically receive PID/IV combos assigned to them to satisfy their nature and their hidden power. The IVs are then Hyper Trained automatically (if appropriate).
-* The priority of the games used for legality is in the descending order in which games are released.
+* Friendship is set to 0 for Frustration and otherwise 255 for Return to maximize base power of these moves.
+* Stat Markings are automatically assigned based on the IVs. This can be disabled under `Tools > Auto Legality Mod > Plugin Settings > UseCompetitiveMarkings`.
+* Female gender is assigned by default unless specified in the Showdown set. This is to reduce the likelihood of being affected by Pokémon who carry Attract as there is a higher female ratio statistically.
+* IV's are intelligently Hyper-Trained. Attack and Speed IVs originally designated as 0 IV or 1 IV are not Hyper-Trained since it is common for competitive Pokémon to minimize Attack or Speed.
+* Previous Generation of Pokémon (Gen 3, Gen 4 and Gen 5) automatically receive PID/IV combos that are compatible with their Nature and Hidden Power. The IVs are then Hyper-Trained automatically if appropriate. Note that if the set specifies 0 or 1 Attack or Speed IVs, the need to respect PID/IV for legality means that these values may not be as low as desired, but they will not be Hyper-Trained to be higher.
+* The priority of games for which the mod searches for encounters is from newest to oldest. This can be changed under the plugin settings.
