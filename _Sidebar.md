@@ -1,7 +1,7 @@
 **Getting Started**
 * [Introduction](https://github.com/architdate/PKHeX-Plugins/wiki)
 * [[Automatic Legality]]
-* [[Installation]]
+* [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins)
 * [[FAQ]]
 
 ---
