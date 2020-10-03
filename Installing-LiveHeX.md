@@ -1,0 +1,24 @@
+## Installing LiveHeX
+LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
+
+## Requirements ##
+- Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
+- You must complete the [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
+- **sys-botbase** is required for LiveHeX to communicate with the Switch. Download ``sys-botbase.zip`` version 1.3 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+- **NTR** is required for LiveHex to communicate with the 3DS. Follow installation instructions for [BootNTR](https://github.com/44670/BootNTR/releases/); this will not be further covered here.
+
+## Starting LiveHex ##
+- Launch LiveHexUI through ``Tools > Auto Legality Mod > Open Livehex``.
+- To connect LiveHex, you must be either connected to the internet through Y-Comm or in LAN mode. (To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``). However, using Wi-Fi is preferred.
+- Enter your local IP address.  This can be obtained by opening the Homebrew Menu and pressing Y.
+- Enter the port.  The default ports for sys-botbase are **6000** on Switch and **8000** on 3DS via NTR; do not change these values.
+- Click "Connect".  The gray buttons should become active if you did this correctly.
+
+## Features ##
+- **Read on Change Box**: Automatically loads a box from the game when the box is changed in PKHeX.
+- **Inject in Slot**: Enables injection, dragging, and deletion of Pokémon in game. Inject a Pokémon with "Set" or dragging into a box slot.  Remove Pokémon from your box by using "Delete".
+- **Read Current Box**: Updates the current box.  Use this if you have made changes in game that have not updated in LiveHex.
+- **Write Current Box**: Copies the entire current box in PKHeX to the corresponding box in game.
+- **Read/Write from Slot**: Self-explanatory.
+- **Read from Offset**: Allows reading a Pokémon from an arbitrary offset in memory.
+- **RAM Editor**: Arbitrary RAM reading/writing. Be careful with this if you do not understand it.
