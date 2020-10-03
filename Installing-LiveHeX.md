@@ -27,3 +27,8 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **Read/Write from Slot**: Self-explanatory.
 - **Read from Offset**: Allows reading a Pokémon from an arbitrary offset in memory.
 - **RAM Editor**: Arbitrary RAM reading/writing. Be careful with this if you do not understand it.
+
+## Caveats ##
+- NTR on 3DS can be slow, resulting in red boxes. If you have errors, change the box until it appears properly.
+- LGPE does not support adding or deleting Pokémon since it is a list. You should only replace existing Pokémon.
+- You can connect to any of these games as long as Wi-Fi is active. Connecting should work if you are online in-game. It will work at any time on Switch if ldn_mitm is installed. 3DS games, such as SM/USUM, will allow connecting while on the "Continue" screen or while zoomed out to the Home screen.
