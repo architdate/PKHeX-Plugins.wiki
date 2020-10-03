@@ -16,7 +16,8 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - Before connecting LiveHex, you must be either connected to the internet through Y-Comm or in LAN mode. (To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``). However, using Wi-Fi is preferred.
 - Enter your local IP address.  This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
 - Leave the port alone.  The default ports for sys-botbase are **6000** on Switch and **8000** on 3DS via NTR; do not change these values.
-- Click "Connect".  The gray buttons should become active if you did this correctly.
+- Click "Connect".  The gray buttons should become active if you did this correctly.  
+![image](https://user-images.githubusercontent.com/30205550/95000645-48342480-0588-11eb-9218-56ce8374d821.png)
 
 ## Features ##
 - **Read on Change Box**: Automatically loads a box from the game when the box is changed in PKHeX.
