@@ -1,0 +1,53 @@
+## FAQ 
+**Do I need CFW?**  
+Yes, CFW is required for any save editing or live editing.
+
+**Should I use the stable builds or the bleeding edge builds?**  
+Stable builds are recommended for most users. Bleeding edge builds are only for experienced users who want to test the latest commits and are able to troubleshoot errors.
+
+**How do Plugins work?**  
+The plugins provided in this repository make use of PKHeX's `IPlugin` interface to sideload our custom code. PKHeX looks for provided plugins and loads them when the program is launched. These plugins provide various extra features that base PKHeX does not include.
+
+**How does Auto Legality work?**  
+PKHeX provides numerous APIs for checking legality:
+- Searching PKHeX's internal encounter database for encounters that match specifications
+- Generating a PKM from an encounter template  
+
+With this plugin, we can find an encounter and generate a battle-ready PKM with just a `ShowdownSet` template!
+
+## Troubleshooting
+
+**"Legalize Active Pokémon" is not working.**  
+Auto Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate. Here is an example of a Showdown set:
+```
+Charizard-Gmax  
+Ability: Blaze  
+Level: 50  
+EVs: 1 HP  
+IVs: 0 Atk  
+- Flamethrower
+```  
+If you are editing the active Pokémon, ensure that this information is legal and the plugin will fill in the rest once you attempt to "Legalize Active Pokémon". The easiest way to generate a Pokémon is to import with ``CTRL + I``. You can go to [Pokémon Showdown](play.pokemonshowdown.com/) and build a Pokémon in Anything Goes, verify that it is legal, and export a Showdown set to import.
+
+**I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" every time I try to import a set.**  
+Please ensure that you are on the stable builds.
+
+**I am seeing red boxes when I connect with LiveHex.**  
+- On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
+- On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
+
+**When I click "Connect", the program freezes or I get an error about a connection attempt failing.**  
+![image](https://user-images.githubusercontent.com/30205550/94997847-7f4c0b00-0573-11eb-8c7a-9052f736ec6f.png)  
+There is a problem with your connection setup. Ensure that:
+1. You have properly installed sys-botbase or NTR correctly (this includes putting the files in the right place and restarting your console).
+2. Your IP is correct (check Homebrew Menu and press Y).
+3. Your port is 6000 on Switch or 8000 for 3DS (Do not change this!)
+4. Your PC is on the same network as your console.
+5. You are online in-game. If you are on Switch, you can use LAN mode run ldn_mitm.
+6. Your console is close enough to your router to reduce Wi-Fi errors.
+
+**I am getting bad eggs while using sys-botbase version 1.4 or 1.5.**  
+Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues. Version 1.5 has been reported to cause problems with bad eggs, though not as frequently.
+
+**I am unable to generate a Pokémon that is newly released.**  
+The Pokémon must first be legal in base PKHeX. If it is a new event Pokémon, wait until a Wonder Card is released on [Project Pokemon](https://projectpokemon.org/home/files/category/2-event-gallery/). Create an ``mgdb`` folder in the same directory as PKHeX.exe and put new Wonder Cards inside.
