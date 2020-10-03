@@ -6,8 +6,9 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 ## Requirements ##
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
 - You must complete the [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
-- **sys-botbase** is required for LiveHeX to communicate with the Switch. Download ``sys-botbase.zip`` version 1.3 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
-- **NTR** is required for LiveHex to communicate with the 3DS. Follow installation instructions for [BootNTR](https://github.com/44670/BootNTR/releases/); this will not be further covered here.
+- **sys-botbase** is required for LiveHeX to communicate with the Switch.
+  - Download ``sys-botbase.zip`` version 1.3 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+- **NTR** is required for LiveHex to communicate with the 3DS. Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option.
 
 ## Starting LiveHex ##
 - Go to ``Options > Settings > Blank Save Version`` and change this to the generation of game you want to connect to. For example, to connect to Sword, you can pick either Sword or Shield.
