@@ -8,13 +8,13 @@ Stable releases of the mod are posted on GitHub. Stable builds are recommended f
 1. Create a new folder named `plugins` in the same directory as `PKHeX.exe`.  
 ![](https://user-images.githubusercontent.com/30205550/94995896-e57e6100-0566-11eb-9d99-04ead93a0aa6.gif)
 
-1. **VERY IMPORTANT. DO NOT SKIP THIS STEP.** Right click the PKHeX-Plugins zip file, click "Properties", and select to Unblock.
+1. **VERY IMPORTANT. DO NOT SKIP THIS STEP.** Right click the PKHeX-Plugins zip file, click "Properties", and select to Unblock.  
 ![](https://user-images.githubusercontent.com/30205550/94996014-a6044480-0567-11eb-88d4-3e99386961c7.gif)
 
-1. Extract the `dll` files from the PKHeX-Plugins zip file and put them in the `plugins` folder. The `pdb` files can be safely ignored.
+1. Extract the `dll` files from the PKHeX-Plugins zip file and put them in the `plugins` folder. The `pdb` files can be safely ignored.  
 ![](https://user-images.githubusercontent.com/30205550/94996385-098f7180-056a-11eb-94fc-c06d6695bd41.gif)
 
-1. Open PKHeX.exe. The program icon should be blue if you did this correctly. All mod functions and settings should be located in the `Tools > Auto Legality Mod` menu.
+1. Open PKHeX.exe. The program icon should be blue if you did this correctly. All mod functions and settings should be located in the `Tools > Auto Legality Mod` menu.  
 ![](https://user-images.githubusercontent.com/30205550/94996441-64c16400-056a-11eb-9c8b-8c4b99808821.gif)
 
 1. You may optionally choose to set up custom Trainer Data. Read below for the instructions.
@@ -29,14 +29,6 @@ Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
 Note: Trainer data is game version specific. You will need to add a Pokémon from every game that an encounter might come from.
 
 ## Installing Bleeding Edge Releases
-Use the following steps to download the latest bleeding edge build:
-- Join the PKHeX Plugins support Discord by clicking on the image below
-
-[<img src="https://canary.discordapp.com/api/guilds/401014193211441153/widget.png?style=banner2">](https://discord.gg/tDMvSRv)
-- Click on the #builds channel
-- Download the latest successful build (green) posted by BuildBot
-- Follow the same instructions as for stable releases when installing.
-
-![Bleeding Edge Builds](https://i.imgur.com/2Yo6TdA.png)
-
-- You can also assign yourself the BuildUpdates role to get notified for all bleeding edge builds. Just use the command !toggleupdates in the #bot-testing channel
+**This is for testing new features only. NOT RECOMMENDED FOR GENERAL USE. DO NOT PROCEED UNLESS YOU ARE WILLING TO ACCEPT ERRORS.** Revert to stable builds if problems arise.
+1. To test PKHeX-Plugins on the latest commit, you must build the plugins yourself. If you do not know how to do this, this is likely not the release for you.
+1. Bleeding Edge PKHeX-Plugins should be paired with the [Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) of PKHeX.
