@@ -16,6 +16,9 @@ PKHeX provides numerous APIs for checking legality:
 With this plugin, we can find an encounter and generate a battle-ready PKM with just a `ShowdownSet` template!
 
 ## Troubleshooting
+**PKHeX doesn't open after installing the plugins.**  
+**PKHeX opens but the icon is not blue.**  
+Make sure that you have unblocked both dlls. Go back to basic [Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) if you do not know how to do this.
 
 **"Legalize Active Pokémon" is not working.**  
 Auto Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate. Here is an example of a Showdown set:
