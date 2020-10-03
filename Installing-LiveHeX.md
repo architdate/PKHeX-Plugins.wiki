@@ -1,6 +1,8 @@
 ## Installing LiveHeX
 LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
+![](https://user-images.githubusercontent.com/30205550/94997587-c2a57a00-0571-11eb-8926-b79694d80c9b.png)
+
 ## Requirements ##
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
 - You must complete the [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
@@ -8,9 +10,9 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **NTR** is required for LiveHex to communicate with the 3DS. Follow installation instructions for [BootNTR](https://github.com/44670/BootNTR/releases/); this will not be further covered here.
 
 ## Starting LiveHex ##
-- Launch LiveHexUI through ``Tools > Auto Legality Mod > Open Livehex``.
 - Go to ``Options > Settings > Blank Save Version`` and change this to the generation of game you want to connect to. For example, to connect to Sword, you can pick either Sword or Shield.
-- To connect LiveHex, you must be either connected to the internet through Y-Comm or in LAN mode. (To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``). However, using Wi-Fi is preferred.
+- Launch LiveHexUI through ``Tools > Auto Legality Mod > Open Livehex``.
+- Before connecting LiveHex, you must be either connected to the internet through Y-Comm or in LAN mode. (To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``). However, using Wi-Fi is preferred.
 - Enter your local IP address.  This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
 - Leave the port alone.  The default ports for sys-botbase are **6000** on Switch and **8000** on 3DS via NTR; do not change these values.
 - Click "Connect".  The gray buttons should become active if you did this correctly.
