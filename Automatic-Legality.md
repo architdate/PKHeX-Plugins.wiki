@@ -7,7 +7,8 @@ A Pokémon's trainer details (OT and TID) can be pulled from a directory of trai
 
 ## Trainer Data
 Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
-1. Create a `trainers` folder in the same folder as PKHeX.exe.
+1. Create a `trainers` folder in the same folder as PKHeX.exe.  
+![](https://user-images.githubusercontent.com/30205550/94995832-7ef94300-0566-11eb-85a9-eb324f8d2cf6.gif)
 1. Place Pokémon files (e.g. pk8, pk7, etc.) that have the desired trainer data in this folder.
 1. Ensure that `Tools > Auto Legality Mod > Plugin Settings > UseTrainerData` is enabled.
 
