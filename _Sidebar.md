@@ -2,6 +2,7 @@
 * [Introduction](https://github.com/architdate/PKHeX-Plugins/wiki)
 * [[Automatic Legality]]
 * [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins)
+* [Installing LiveHeX]](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-LiveHeX)
 * [[FAQ]]
 
 ---
