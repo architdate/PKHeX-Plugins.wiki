@@ -15,7 +15,6 @@
 * [[Legalize Pokemon / Legalize Box]]
 * [[Living Dex]]
 * [[MGDB Downloader]]
-* [[PGL Rental Team Genning]]
 * [[Smogon Genning]]
 * [[URL Genning]]
 * [[GPSS Tools]]
