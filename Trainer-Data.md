@@ -1,4 +1,3 @@
-## Trainer Data:  
 Once you have completed the [Basic Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins), you can optionally choose to set custom Trainer Data.
 
 **Overview and Setup:**  
