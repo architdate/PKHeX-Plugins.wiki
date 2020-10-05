@@ -17,16 +17,7 @@ Stable releases of the mod are posted on GitHub. Stable builds are recommended f
 1. Open PKHeX.exe. The program icon should be blue if you did this correctly. All mod functions and settings should be located in the `Tools > Auto Legality Mod` menu.  
 ![](https://user-images.githubusercontent.com/30205550/94996441-64c16400-056a-11eb-9c8b-8c4b99808821.gif)
 
-1. You may optionally choose to set up custom Trainer Data. Read below for the instructions.
-
-## Trainer Data
-Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
-1. Create a `trainers` folder in the same folder as PKHeX.exe.  
-![](https://user-images.githubusercontent.com/30205550/94996801-3c3a6980-056c-11eb-887f-c0e511e2b738.gif)
-1. Place Pokémon files (e.g. pk8, pk7, etc.) that have the desired trainer data in this folder.
-1. Ensure that `Tools > Auto Legality Mod > Plugin Settings > UseTrainerData` is enabled.
-
-Note: Trainer data is game version specific. You will need to add a Pokémon from every game that an encounter might come from.
+1. You may optionally choose to set up custom [Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data).
 
 ## Installing Bleeding Edge Releases
 **This is for testing new features only. NOT RECOMMENDED FOR GENERAL USE. DO NOT PROCEED UNLESS YOU ARE WILLING TO ACCEPT ERRORS.** Revert to stable builds if problems arise.
