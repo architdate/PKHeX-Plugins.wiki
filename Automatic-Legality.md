@@ -3,7 +3,7 @@ Auto Legality is the core feature of this mod. It automatically creates and lega
 
 All values of the Showdown set must be legal for the mod to find a compatible encounter from a Pokémon game. Once an encounter is identified, extra data is added to the provided Showdown Set's data to create a complete, legal Pokémon.
 
-A Pokémon's trainer details (OT and TID) can be pulled from a directory of trainer data. See the [Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installation#trainer-data) page for instructions.
+A Pokémon's trainer details (OT and TID) can be pulled from a directory of trainer data. See the [Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer_Data) page for instructions.
 
 ## Generating
 * Friendship is set to 0 for Frustration and otherwise 255 for Return to maximize base power of these moves.
