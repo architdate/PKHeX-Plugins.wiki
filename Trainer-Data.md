@@ -1,19 +1,22 @@
-### Trainer Data:  
+## Trainer Data:  
 
 **Overview and Setup:**  
-This feature lets you add your own trainer data to the Pokemon generated through this mod instead of the default trainer details.
-- First, create a new folder called `trainers` in the same directory as `PKHeX.exe`.
-- Create a Pokemon manually on PKHeX from a specific game, and give it your desired trainer details.
-- Save this Pokemon in the `trainers` folder.
-- You can save multiple pokemon in this folder from different games.
-- Restart PKHeX.exe
-- The mod will now use the trainer data from `trainers` folder **if it exists for that specific origin game**.
+Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
+1. Create a `trainers` folder in the same folder as PKHeX.exe.  
+![](https://user-images.githubusercontent.com/30205550/94996801-3c3a6980-056c-11eb-887f-c0e511e2b738.gif)
+1. Create a Pokémon manually on PKHeX from a specific game and give it your desired trainer details. The Pokémon does not need to be legal.
+1. Save the Pokémon file in the `trainers` folder. It should end in an extension like `.pk8`, `.pk7`, `.xk3`, etc.
+1. You can continue to add custom Pokémon for each game version that you want custom trainer data.
+1. Ensure that `Tools > Auto Legality Mod > Plugin Settings > UseTrainerData` is enabled.
+1. Restart PKHeX.exe
+1. The mod will now use the trainer data from `trainers` folder **if it exists for that specific origin game**.
 
-**Further Notes:**
+**Further Notes:**  
+Trainer data is game version specific. You will need to add Pokémon from each game where want custom trainer data. Otherwise, the mod will follow these rules:
 - If multiple trainer details exist for the same game, the mod will randomly choose one of the available details.
-- If there is no trainer data for the origin game of the Pokemon that was genned, it will attempt to use the trainer data from a game in the same generation as the origin game.
-- If there is no trainer data for the generation of the Pokemon that was genned, it will attempt to use a random trainer data from any generation if available.
-- If none of the above apply, there will be no trainer data used!
+- If there is no trainer data for the origin game, it will attempt to use the trainer data from a game in the same generation as the origin game.
+- If there is no trainer data in the same generation as the origin game, it will attempt to use a random trainer data from any generation.
+- If none of the above apply, no trainer data will be used!
 
 Your `trainers` folder should only contain Pokemon files. An example `trainers` folder is shown here!
 ![trainers folder](https://i.imgur.com/A4sl7Hd.png)
