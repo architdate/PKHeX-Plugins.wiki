@@ -8,7 +8,7 @@ PKHeX Plugins add additional utilities to [PKHeX](https://github.com/kwsch/pkhex
 - Gen Smogon Sets: generates legal versions of all sets from the [Smogon StrategyDex](https://www.smogon.com/dex/) when provided a generation and Pokémon
 - PKSM and GPSS Tools
 
-Individual features and more are described on in more detail. See the sidebar for the list.
+Individual features and more are described in more detail. See the sidebar for the list.
 
 ## Building  
 
