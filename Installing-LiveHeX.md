@@ -1,4 +1,3 @@
-## Installing LiveHeX
 LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
 ![](https://user-images.githubusercontent.com/30205550/94997587-c2a57a00-0571-11eb-8926-b79694d80c9b.png)
