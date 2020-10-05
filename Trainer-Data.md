@@ -1,6 +1,6 @@
 ### Trainer Data:  
 
-**Overview and Setup:**
+**Overview and Setup:**  
 This feature lets you add your own trainer data to the Pokemon generated through this mod instead of the default trainer details.
 - First, create a new folder called `trainers` in the same directory as `PKHeX.exe`.
 - Create a Pokemon manually on PKHeX from a specific game, and give it your desired trainer details.
