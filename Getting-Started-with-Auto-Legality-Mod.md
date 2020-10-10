@@ -26,14 +26,3 @@ There are several ways to import a Showdown set into ALM. If you are importing o
 This option is more difficult to use than Importing Showdown Sets. It looks at the basic information entered for the active Pokémon in the left sidebar and then fills in extra information to make it legal.  This option can be found via `Tools > Auto Legality Mod > Legalize Active Pokémon`. The characteristics that must be legal before you start are the same as those for Importing Showdown Sets.  
 - Holding `Ctrl` while clicking this option will try to legalize everything in the active box.
 - Holding `Ctrl + Shift` while clicking this option will try to legalize all boxes.
-
-### Features (can be toggled via Plugin Settings):
-
-- **Automatic Trainer Data:**  Make a folder called `trainers` in the same directory as PKHeX then drag a pokémon file that includes your TID, SID, Gender, and OT. You can create multiple files for each game’s trainer data. If trainer data is not present for the specific game, it will try it's best to choose from the trainers available to it.
-
-- **Automatic Ribbons:** When importing sets into PKHeX, all available legal Ribbons will be added to said pokemon.
-
-- **Automatic Matching Pokeballs:** A custom pokéball will be applied for each pokémon imported, based on the color data of said pokémon. This will work even on shiny pokemon.
-
-- **Automatic Markings:** Markings will be applied wherever possible for the Pokemon. These markings are based on IVs and do not take hypertraining into account.
-
