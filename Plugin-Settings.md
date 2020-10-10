@@ -16,9 +16,10 @@ These can be accessed under `Tools > Auto Legality Mod > Plugin Settings`.
 - **SetAllLegalRibbons**: Adds all ribbons that are legal according to PKHeX legality.
 - **SetBattleVersion**: If enabled, ALM will set all past-generation Pokémon as Battle Ready for games that support it.
 - **SetMatchingBalls**: Attempts to match a Poké Ball to the color of the Pokémon. Nonshiny Pokémon colors are based on the Pokédex color, while shiny Pokémon colors are implemented specially for ALM.
-- **SetRandomTracker**: If enabled, ALM will randomzize a HOME tracker for every Pokémon. It is still recommended to put the Pokémon in HOME manually so it can be assigned a legitimate tracker.
-- **USBBotBasePreferred**: Allows LiveHex to use USB-Botbase instead of sys-botbase.
-- **UseCompetitiveMarkings**: Markings will be applied when applicable for the Pokémon's IVs. An IV of 31 will be set to blue, and an IV of 0 will be set to pink. These markings do not take Hyper Training into account.
-- **UseMarkings**: 
+- **SetRandomTracker**: If enabled, ALM will randomize a HOME tracker for every Pokémon. It is still recommended to put the Pokémon in HOME manually so it can be assigned a legitimate tracker.
+- **USBBotBasePreferred**: Allows LiveHeX to use USB-Botbase instead of sys-botbase.
+- **UseCompetitiveMarkings** / **UseMarkings**: If **UseMarkings** is enabled, markings will be applied when applicable for the Pokémon's IVs. These do not take Hyper Training into account and should not be confused with [Marks](https://bulbapedia.bulbagarden.net/wiki/Mark). 
+    - If **UseMarkings** is enabled and **UseCompetitiveMarkings** is disabled, ALM uses PKHeX's default behavior.  An IV of 31 will be set to blue, and an IV of 0 will be set to red.
+    - If **UseMarkings** and **UseCompetitiveMarkings** are both enabled, ALM sets IVs of 31 blue and IVs of 30 to red.
 - **UseTrainerData**: Enables use of custom trainer data. See the [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data) page for how to set this up.
 - **UseXOROSHIRO**: Generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper Trained afterwards.
