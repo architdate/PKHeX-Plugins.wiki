@@ -13,12 +13,10 @@
 ---
 
 **Features and Guides**
-* [[Auto Legality Mod]]
+* [Getting Started with Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
 * [[Export Box To Showdown]]
-* [[Legalize Pokemon / Legalize Box]]
 * [[Living Dex]]
 * [[MGDB Downloader]]
 * [[Smogon Genning]]
-* [[URL Genning]]
 * [[GPSS Tools]]
 * [QR Codes & PGL Genning](https://github.com/architdate/PKHeX-Plugins/wiki/Export-QR-Codes-and-PGL-Rental-Team-Genning)
