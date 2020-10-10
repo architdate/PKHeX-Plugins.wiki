@@ -48,7 +48,7 @@ There is a problem with your connection setup. Ensure that:
 6. Your console is close enough to your router to reduce Wi-Fi errors.
 
 **I am getting bad eggs while using sys-botbase version 1.4 or 1.5.**  
-Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues. Version 1.5 has been reported to cause problems with bad eggs, though not as frequently.
+Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues. Version 1.5 has been reported to cause problems with bad eggs, though not as frequently. Remember to restart your Switch after changing a sysmodule.
 
 **I am unable to generate a Pokémon that is newly released.**  
 The Pokémon must first be legal in base PKHeX. If it is a new event Pokémon, wait until a Wonder Card is released on [Project Pokemon](https://projectpokemon.org/home/files/category/2-event-gallery/). Create an ``mgdb`` folder in the same directory as PKHeX.exe and put new Wonder Cards inside.
