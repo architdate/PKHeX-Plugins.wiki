@@ -10,4 +10,4 @@
     * For example, if you want to pull all Tyranitar sets from Gen 7, you can pick any of Sun, Moon, Ultra Sun, or Ultra Moon.
 * Set the active Pokémon species in the left panel to the Pokémon of interest. You can leave the rest of the fields as is -- the active Pokémon does not need to be legal.
 * Go to `Tools > Auto Legality Mod > Gen Smogon Sets` to pull the sets.
-* If you have **PromptForSmogonImport** on under `Plugin Settings`, you will be asked if you want to import each set. Otherwise, ALM will pull every set that is available
+* If you have **PromptForSmogonImport** on under `Plugin Settings`, you will be asked if you want to import each set. Otherwise, ALM will pull every set that is available.
