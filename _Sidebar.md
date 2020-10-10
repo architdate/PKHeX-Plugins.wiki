@@ -7,13 +7,13 @@
 
 **Installation**
 * [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins)
-* [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data)
 * [Installing LiveHeX](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-LiveHeX)
 
 ---
 
 **Features**
 * [Getting Started with Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
+* [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data)
 * [Plugin Settings](https://github.com/architdate/PKHeX-Plugins/wiki/Plugin-Settings)
 * [[Export Box To Showdown]]
 * [[Living Dex]]
