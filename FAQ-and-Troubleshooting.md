@@ -26,6 +26,13 @@ Auto Legality Mod does not create legal sets for you; it takes the bare minimum 
 **I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" every time I try to import a set.**  
 Please ensure that you are on the stable builds.
 
+**I can't legalize a newly released Pokémon.** 
+- If this is not an event Pokémon, this may not be possible on the latest stable build.
+- For new event Pokémon, you need to configure base PKHeX to register the Wonder Card. Normally, Wonder Cards are bundled into stable releases.
+  - Wait until a Wonder Card is released on [Project Pokémon](https://projectpokemon.org/home/files/category/2-event-gallery/).
+  - Download the missing wc8 and put it in an `mgdb` folder in the same folder as PKHeX.exe. A Wonder Card is NOT a pk8 file.
+  - Restart PKHeX afterwards.
+
 **I am seeing red boxes when I connect with LiveHex.**  
 - On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
