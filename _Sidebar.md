@@ -11,6 +11,6 @@
 ---
 **Features**
 * [Getting Started with Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
-* [[Living Dex]]
-* [[Smogon Genning]]
+* [Generating a Living Dex](https://github.com/architdate/PKHeX-Plugins/wiki/Generating-a-Living-Dex-and-Smogon-StrategyDex-sets#generate-living-dex)
+* [Generating Smogon StrategyDex Sets](https://github.com/architdate/PKHeX-Plugins/wiki/Generating-a-Living-Dex-and-Smogon-StrategyDex-sets#gen-smogon-sets)
 * [Less Used Features](https://github.com/architdate/PKHeX-Plugins/wiki/Less-Used-Features)
