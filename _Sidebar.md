@@ -1,6 +1,6 @@
 **Getting Started**
 * [Introduction](https://github.com/architdate/PKHeX-Plugins/wiki)
-* [[Automatic Legality]]
+* [How does Automatic Legality Mod (ALM) work?](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F)
 * [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins)
 * [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data)
 * [Installing LiveHeX](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-LiveHeX)
