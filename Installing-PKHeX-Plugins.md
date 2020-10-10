@@ -1,5 +1,19 @@
 ## Installing Stable Releases
-Stable releases of the mod are posted on GitHub. Stable builds are recommended for most users. To install stable build of PKHeX-Plugins:
+Stable builds are recommended for the vast majority of users. They are are posted on GitHub.
+
+### Installation for Dummies  
+This installation method simply requires you to download an exe and run it. If you still cannot get this to work, follow the Standard Installation Instructions.
+1. Download the latest stable PKHeX release from [Project Pokémon](https://projectpokemon.org/home/files/file/1-pkhex/).
+1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
+![](https://user-images.githubusercontent.com/30205550/95658946-a3fc3180-0ae3-11eb-9d92-194effaf8712.png)
+
+1. Close all PKHeX windows.
+1. Right-click and extract the PKHeX archive to a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in OneDrive or in any system location such as System32.
+1. Place the `almsetup_stable.exe` file in the same folder as `PKHeX.exe` and double-click. Allow the program to run.
+1. This should install stable PKHeX-Plugins properly and complete all other tasks required.
+
+### Standard Installation Instructions  
+These are the installation instructions for manually installing the plugins.  
 1. Download the latest stable PKHeX release from [Project Pokémon](https://projectpokemon.org/home/files/file/1-pkhex/).
 1. Download the latest stable PKHeX-Plugins release from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
 ![](https://user-images.githubusercontent.com/30205550/94995652-35f4bf00-0565-11eb-8717-1bf7cbfd54a8.png)
