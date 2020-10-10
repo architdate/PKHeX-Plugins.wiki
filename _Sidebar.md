@@ -11,7 +11,6 @@
 ---
 **Features**
 * [Getting Started with Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
-* [[Export Box To Showdown]]
 * [[Living Dex]]
 * [[Smogon Genning]]
 * [Less Used Features](https://github.com/architdate/PKHeX-Plugins/wiki/Less-Used-Features)
