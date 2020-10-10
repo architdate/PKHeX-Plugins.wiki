@@ -4,6 +4,9 @@ This is a Gen 6 and Gen 7 exclusive feature. The Switch does not have a camera t
 **Examples where this can be useful:**
 [SMPatcher by SciresM](https://github.com/SciresM/SMPatcher/releases)
 
+## Export Box to ALM Showdown Template  
+Exports all Pokémon from the current box using ALM's Showdown template. This includes the standard Showdown set data as well as extra information for `Ball:`, `Language:`, `OT:`, `TID:`, `SID:`, and `OTGender:`.  These templates can then be shared with other users and others applications. They can also be used on Pokémon Showdown, which ignores the extra fields.
+
 ## GPSS Tools  
 FlagBrew's [Global PKSM Sharing Service (GPSS)](https://flagbrew.org/gpss/) is a Pokémon sharing platform managed by the FlagBrew team.
 - **Upload to GPSS:** Uploads the Pokémon that is currently being edited in the left tab to GPSS. 
