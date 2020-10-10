@@ -12,8 +12,9 @@
 
 ---
 
-**Features and Guides**
+**Features**
 * [Getting Started with Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
+* [Plugin Settings](https://github.com/architdate/PKHeX-Plugins/wiki/Plugin-Settings)
 * [[Export Box To Showdown]]
 * [[Living Dex]]
 * [[MGDB Downloader]]
