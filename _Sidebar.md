@@ -1,14 +1,18 @@
-**Getting Started**
+**Information**
 * [Introduction](https://github.com/architdate/PKHeX-Plugins/wiki)
 * [How does Automatic Legality Mod (ALM) work?](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F)
-* [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins)
-* [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data)
-* [Installing LiveHeX](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-LiveHeX)
 * [FAQ & Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting)
 
 ---
 
-**Features**
+**Installation**
+* [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins)
+* [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data)
+* [Installing LiveHeX](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-LiveHeX)
+
+---
+
+**Features and Guides**
 * [[Auto Legality Mod]]
 * [[Export Box To Showdown]]
 * [[Legalize Pokemon / Legalize Box]]
