@@ -13,7 +13,5 @@
 * [Getting Started with Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
 * [[Export Box To Showdown]]
 * [[Living Dex]]
-* [[MGDB Downloader]]
 * [[Smogon Genning]]
-* [[GPSS Tools]]
-* [QR Codes & PGL Genning](https://github.com/architdate/PKHeX-Plugins/wiki/Export-QR-Codes-and-PGL-Rental-Team-Genning)
+* [Less Used Features](https://github.com/architdate/PKHeX-Plugins/wiki/Less-Used-Features)
