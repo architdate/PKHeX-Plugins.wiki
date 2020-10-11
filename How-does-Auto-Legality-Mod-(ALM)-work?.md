@@ -1,5 +1,5 @@
 ## Introduction
-Auto Legality Mod (ALM) automatically creates and legalizes a Pokémon based on valid Pokémon Showdown sets which can be made on [Pokémon Showdown's website](https://play.pokemonshowdown.com/teambuilder).
+Auto=Legality Mod (ALM) automatically creates and legalizes a Pokémon based on valid Pokémon Showdown sets which can be made on [Pokémon Showdown's website](https://play.pokemonshowdown.com/teambuilder).
 
 All values of the Showdown set must be legal for the mod to find a compatible encounter from a Pokémon game. Once an encounter is identified, extra data is added to the provided Showdown Set's data to create a complete, legal Pokémon.
 
@@ -7,7 +7,7 @@ A Pokémon's trainer details (OT and TID) can be pulled from a directory of trai
 
 ## Generating
 * Friendship is set to 0 for Frustration and otherwise 255 for Return to maximize base power of these moves.
-* Stat Markings are automatically assigned based on the IVs. This can be disabled under `Tools > Auto Legality Mod > Plugin Settings > UseCompetitiveMarkings`.
+* Stat Markings are automatically assigned based on the IVs. This can be disabled under `Tools > Auto=Legality Mod > Plugin Settings > UseCompetitiveMarkings`.
 * Female gender is assigned by default unless specified in the Showdown set. This is to reduce the likelihood of being affected by Pokémon who carry Attract as there is a higher female ratio statistically.
 * IV's are intelligently Hyper Trained. Attack and Speed IVs originally designated as 0 IV or 1 IV are not Hyper Trained since it is common for competitive Pokémon to minimize Attack or Speed.
 * Pokémon sets that are level 50 are assumed to be for ranked, which automatically downlevels a Pokémon to 50. As a result, they will be generated at level 100 where they can take advantage of Hyper-Training for optimal IVs.
