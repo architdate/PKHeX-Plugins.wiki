@@ -1,8 +1,8 @@
 ## Additional ALM Showdown Lines
 ALM allows adding extra lines in a Showdown set to further customize a Pokémon. These lines should not interfere when imported into Pokémon Showdown unless otherwise stated. Add these lines before the Pokémon moves. These settings will be attempted if legal.
-- `Ball`: Allows setting a custom Poké Ball if legal.
+- `Ball`: Allows setting a custom Poké Ball if legal. Example: `Ball: Master Ball`
 - `Shiny`: Instead of `Yes`, this can be set to `Star` or `Square` to specify a specific type of shiny animation. Pokémon Showdown only accepts `Yes` so this is not backwards compatible.
-- `Language`: Specify the language of the Pokémon.
+- `Language`: Specify the language of the Pokémon. This must be written out like `Language: Japanese`. List of languages: `Japanese`, `English`, `French`, `Italian`, `Spanish`, `Korean`, `German`, `ChineseT`, `ChineseS`.
 - `OT`: Sets a custom Original Trainer name.
 - `OTGender`: Set a custom Original Trainer gender.
 - `TID`: Sets a custom TID. This should be 6 digits for Generation 7 onward and 5 digits otherwise.
