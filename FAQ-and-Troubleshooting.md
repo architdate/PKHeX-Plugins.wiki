@@ -8,12 +8,12 @@ Stable builds are recommended for most users. Bleeding edge builds are only for 
 **How do Plugins work?**  
 The plugins provided in this repository make use of PKHeX's `IPlugin` interface to sideload our custom code. PKHeX looks for provided plugins and loads them when the program is launched. These plugins provide various extra features that base PKHeX does not include.
 
-**How does Auto Legality work?**  
+**How does Auto-Legality Mod work?**  
 PKHeX provides numerous APIs for checking legality:
 - Searching PKHeX's internal encounter database for encounters that match specifications
 - Generating a PKM from an encounter template  
 
-With this plugin, we can find an encounter and generate a battle-ready PKM with just a `ShowdownSet` template!
+With this plugin, we can find an encounter and generate a battle-ready PKM with just a `ShowdownSet` template! See [this page](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F) for more details on how ALM works.
 
 ## Troubleshooting
 **PKHeX doesn't open after installing the plugins.**  
@@ -21,7 +21,7 @@ With this plugin, we can find an encounter and generate a battle-ready PKM with 
 Make sure that you have unblocked both dlls. Go back to basic [Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) if you do not know how to do this.
 
 **"Legalize Active Pokémon" is not working.**  
-Auto Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate basic information. Recommendation is to start with Import Showdown Set first by following the [Getting Started with Auto Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod) page.
+Auto-Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate basic information. Recommendation is to start with Import Showdown Set first by following the [Getting Started with Auto-Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod) page.
 
 **I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" every time I try to import a set.**  
 Please ensure that you are on the stable builds.
