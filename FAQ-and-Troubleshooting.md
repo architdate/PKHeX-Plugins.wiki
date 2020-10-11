@@ -29,7 +29,7 @@ Please ensure that you are on the stable builds.
 **I can't legalize a newly released Pokémon.** 
 - If this is not an event Pokémon, this may not be possible on the latest stable build.
 - For new event Pokémon, you need to configure base PKHeX to register the Wonder Card. Normally, Wonder Cards are bundled into stable releases.
-  - Wait until a Wonder Card is released on [Project Pokémon](https://projectpokemon.org/home/files/category/2-event-gallery/).
+  - Wait until the Wonder Card is released on the Project Pokémon [Event Gallery website](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Event Database Github repository](https://github.com/projectpokemon/EventsGallery)
   - Download the missing wc8 and put it in an `mgdb` folder in the same folder as PKHeX.exe. A Wonder Card is NOT a pk8 file.
   - Restart PKHeX afterwards.
 
