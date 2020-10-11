@@ -1,0 +1,35 @@
+## Additional ALM Showdown Lines
+ALM allows adding extra lines in a Showdown set to further customize a Pokémon. These lines should not interfere when imported into Pokémon Showdown unless otherwise stated. Add these lines before the Pokémon moves. These settings will be attempted if legal.
+- `Ball`: Allows setting a custom Poké Ball if legal.
+- `Shiny`: Instead of `Yes`, this can be set to `Star` or `Square` to specify a specific type of shiny animation. Pokémon Showdown only accepts `Yes` so this is not backwards compatible.
+- `Language`: Specify the language of the Pokémon.
+- `OT`: Sets a custom Original Trainer name.
+- `OTGender`: Set a custom Original Trainer gender.
+- `TID`: Sets a custom TID. This should be 6 digits for Generation 7 onward and 5 digits otherwise.
+- `SID`: Sets a custom SID. This should be 4 digits for Generation 7 onward and 5 digits otherwise.
+
+### Example Usage
+This set will attempt to create a star shiny JPN-tagged Scorbunny with OT: Jotaro, TID: 444444. SID will not be visible.
+```
+Scorbunny @ Life Orb
+Ability: Libero
+Level: 5
+Shiny: Star
+Ball: Poke Ball
+Language: Japanese
+OT: Jotaro
+OTGender: Male
+TID: 444444
+SID: 1111
+EVs: 116 HP / 188 Atk / 204 Spe  
+Jolly Nature  
+- Blaze Kick  
+- Sucker Punch  
+- Gunk Shot  
+- High Jump Kick
+```
+
+## Batch Editor (Advanced)
+Development build (not yet stable) of PKHex-Plugins allows adding Batch Editor options to Showdown sets in the same manner.  For example, the line `.RibbonEffort=true` can be added to a set in the same manner as extra ALM Showdown lines to request that the generated Pokémon come with the Effort Ribbon.
+
+Batch Editor usage will not be covered in greater detail. We recommend you read the [Batch Editor Guide](https://projectpokemon.org/tutorials/save-editing/using-pkhex/how-to-use-the-batch-editor-in-pkhex-r77/) for how this works.
