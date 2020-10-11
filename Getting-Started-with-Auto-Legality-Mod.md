@@ -19,7 +19,7 @@ There are several ways to import a Showdown set into ALM. If you are importing o
 1. **Import with Auto-Legality Mod**: Click on `Tools > Auto-Legality Mod > Import with Auto-Legality Mod`. You can import multiple sets at once if they are all copied to clipboard. As you can see in the image below, `Ctrl + I` is a shortcut.
 
     ![almusage](https://user-images.githubusercontent.com/30205550/95661107-3dcadb00-0af2-11eb-8208-f62bf4404d35.gif)
-1. **Import from File**: If you do not have anything copied to clipboard, using either of the above methods will ask you to select a file from your computer. This file should be a text file listing multiple consecutive sets. You can also trigger this by holding `Shift` while clicking `Import with Auto-Legality Mod`.
+1. **Import from File**: If you do not have anything copied to clipboard, trying to import with Auto-Legality Mod will ask you to select a file from your computer. This file should be a text file listing multiple consecutive sets. You can also trigger this by holding `Shift` while clicking `Import with Auto-Legality Mod`.
 1. **Import from URL**: To generate Pokémon from a PokePaste or Pastebin URL, copy the URL to clipboard and use `Tools > Auto-Legality Mod > Generate from URL` instead.
 
 ## Legalize Active Pokémon / Legalize Active Box
