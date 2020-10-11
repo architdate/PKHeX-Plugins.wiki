@@ -26,12 +26,13 @@ Auto-Legality Mod does not create legal sets for you; it takes the bare minimum 
 **I am having an error like "Field not found: 'PKHeX.Core.Legal.CanEatMaxSoup'" every time I try to import a set.**  
 Please ensure that you are on the stable builds.
 
-**I can't legalize a newly released Pokémon.** 
-- If this is not an event Pokémon, this may not be possible on the latest stable build.
-- For new event Pokémon, you need to configure base PKHeX to register the Wonder Card. Normally, Wonder Cards are bundled into stable releases.
-  - Wait until the Wonder Card is released on the Project Pokémon [Event Gallery](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Github repository](https://github.com/projectpokemon/EventsGallery).
-  - Download the missing wc8 and put it in an `mgdb` folder in the same folder as PKHeX.exe. A Wonder Card is NOT a pk8 file; putting pk8 files into this directory will not work.
-  - Restart PKHeX afterwards.
+**I can't legalize a newly released Pokémon.**  
+The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundled into stable releases.
+- If it is a new event Pokémon, wait until a Wonder Card is released on Project Pokémon [Event Gallery](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Github repository](https://github.com/projectpokemon/EventsGallery)
+- Create an ``mgdb`` folder in the same directory as PKHeX.exe and put new Wonder Cards inside.
+- If it is not an event Pokémon, this may not be possible on the latest stable build.
+- A Wonder Card is NOT a pk8 file; putting pk8 files into this directory will not work.
+- Restart PKHeX afterwards.
 
 **I am seeing red boxes when I connect with LiveHex.**  
 - On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
@@ -49,6 +50,3 @@ There is a problem with your connection setup. Ensure that:
 
 **I am getting bad eggs while using sys-botbase version 1.4 or 1.5.**  
 Revert to [sys-botbase version 1.3](https://github.com/olliz0r/sys-botbase/releases/tag/v1.3). Version 1.4 is known to cause many issues. Version 1.5 has been reported to cause problems with bad eggs, though not as frequently. Remember to restart your Switch after changing a sysmodule.
-
-**I am unable to generate a Pokémon that is newly released.**  
-The Pokémon must first be legal in base PKHeX. If it is a new event Pokémon, wait until a Wonder Card is released on [Project Pokemon](https://projectpokemon.org/home/files/category/2-event-gallery/). Create an ``mgdb`` folder in the same directory as PKHeX.exe and put new Wonder Cards inside.
