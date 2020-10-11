@@ -4,7 +4,7 @@
 * This will overwrite any existing Pokémon in your boxes, so it is best to try this with an empty save file.
 * If you want a shiny living Pokédex, we recommend you learn to use the base PKHeX Batch Editor. Here is a [How to Use the Batch Editor in PKHeX tutorial](https://projectpokemon.org/tutorials/save-editing/using-pkhex/how-to-use-the-batch-editor-in-pkhex-r77/) from Project Pokemon.
 
-## Gen Smogon Sets  
+## Generate Smogon Sets  
 * This feature pulls all the sets from the Smogon StrategyDex for a specific Pokémon and generation and converts them into legal Pokémon in your save file.
 * To use this, first go to `Options > Settings > Blank Save Version` and pick a game for the appropriate generation and Pokémon.
     * For example, if you want to pull all Tyranitar sets from Gen 7, you can pick any of Sun, Moon, Ultra Sun, or Ultra Moon.
