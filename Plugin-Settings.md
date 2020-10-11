@@ -1,7 +1,7 @@
 This page describes further settings that you can change to customize PKHeX-Plugins for your own use.
 
 ## Plugin Settings  
-These can be accessed under `Tools > Auto Legality Mod > Plugin Settings`.  
+These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.  
 - **AllowTrainerOverride**: Accepts `OT:`, `TID:`, `SID:`, and `OTGender:` as additional elements of a Showdown set. These may not be preserved if it is not possible for legality.
 - **EnableEasterEggs**: Produces an Easter Egg Pokémon if the provided set is illegal.
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
