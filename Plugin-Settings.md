@@ -23,6 +23,3 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
     - If **UseMarkings** and **UseCompetitiveMarkings** are both enabled, ALM sets IVs of 31 blue and IVs of 30 to red.
 - **UseTrainerData**: Enables use of custom trainer data. See the [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data) page for how to set this up.
 - **UseXOROSHIRO**: Generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper Trained afterwards.
-
-## Additional Showdown Set Lines
-- To be done.
