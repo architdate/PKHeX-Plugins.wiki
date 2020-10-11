@@ -16,7 +16,7 @@ Showdown sets are the easiest method to use ALM. It is highly recommended that y
 
 ## Importing Showdown Sets
 There are several ways to import a Showdown set into ALM. If you are importing only one Pokémon, it will be added to the active Pokémon panel on the left. If you are importing multiple sets at once, they will be added to the active box.
-1. **Import with Auto Legality Mod**: Click on `Tools > Auto Legality Mod > Import with Auto-Legality Mod`. You can import multiple sets at once if they are all copied to clipboard. As you can see in the image below, `Ctrl + I` is a shortcut.  .
+1. **Import with Auto Legality Mod**: Click on `Tools > Auto Legality Mod > Import with Auto-Legality Mod`. You can import multiple sets at once if they are all copied to clipboard. As you can see in the image below, `Ctrl + I` is a shortcut.
 
     ![almusage](https://user-images.githubusercontent.com/30205550/95661107-3dcadb00-0af2-11eb-8208-f62bf4404d35.gif)
 1. **Import from File**: If you do not have anything copied to clipboard, using either of the above methods will ask you to select a file from your computer. This file should be a text file listing multiple consecutive sets. You can also trigger this by holding `Shift` while clicking `Import with Auto-Legality Mod`.
