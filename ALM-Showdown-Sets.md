@@ -5,8 +5,9 @@ ALM allows adding extra lines in a Showdown set to further customize a Pokémon.
 - `Language`: Specify the language of the Pokémon. This must be written out like `Language: Japanese`. List of languages: `Japanese`, `English`, `French`, `Italian`, `Spanish`, `Korean`, `German`, `ChineseT`, `ChineseS`.
 - `OT`: Sets a custom Original Trainer name.
 - `OTGender`: Set a custom Original Trainer gender.
-- `TID`: Sets a custom TID. This should be 6 digits for Generation 7 onward and 5 digits otherwise.
-- `SID`: Sets a custom SID. This should be 4 digits for Generation 7 onward and 5 digits otherwise.
+- TID and SID must both be used to configure custom trainer ID.
+    - `TID`: Sets a custom TID. This should be 6 digits for Generation 7 onward and 5 digits otherwise.
+    - `SID`: Sets a custom SID. This should be 4 digits for Generation 7 onward and 5 digits otherwise.
 
 ### Example Usage
 This set will attempt to create a star shiny JPN-tagged Scorbunny with OT: Jotaro, TID: 444444. SID will not be visible.
