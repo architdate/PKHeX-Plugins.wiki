@@ -11,7 +11,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 
 ## Starting LiveHeX ##
 - Go to ``Options > Settings > Blank Save Version`` and change this to the game you want to connect to.
-- Launch LiveHeXUI through ``Tools > Auto-Legality Mod > Open Livehex``.
+- Launch LiveHeXUI through ``Tools > Auto-Legality Mod > Open LiveheX``.
 - You can connect to any of these games as long as Wi-Fi is active.
     - Connecting should work if you are online in-game.
     - It will work at any time on Switch if ldn_mitm is installed or if you are in native LAN mode. To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``.
