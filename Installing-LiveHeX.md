@@ -10,7 +10,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **NTR** is required for LiveHeX to communicate with the 3DS. Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option. Make sure you press `X + Y` and select `Enable Debugger`.
 
 ## Starting LiveHeX ##
-- Go to ``Options > Settings > Blank Save Version`` and change this to the generation of game you want to connect to. For example, to connect to Sword, you can pick either Sword or Shield.
+- Go to ``Options > Settings > Blank Save Version`` and change this to the game you want to connect to.
 - Launch LiveHeXUI through ``Tools > Auto-Legality Mod > Open Livehex``.
 - You can connect to any of these games as long as Wi-Fi is active.
     - Connecting should work if you are online in-game.
