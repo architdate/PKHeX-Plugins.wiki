@@ -15,7 +15,8 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - You can connect to any of these games as long as Wi-Fi is active.
     - Connecting should work if you are online in-game.
     - It will work at any time on Switch if ldn_mitm is installed or if you are in native LAN mode. To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``.
-    - 3DS games, such as SM/USUM, will allow connecting while on the "Continue" screen at start or while zoomed out to the Home screen.
+    - 3DS games additionally allow connecting while on the "Continue" screen at start or while the game is minimized and you are zoomed out to the Home screen.
+    - NFC patching is available for SM/USUM; if you connect while the game is minimized or while you are online, LiveHeX will maintain its connectivity while you are in-game even if you are no longer online.
 - Enter your local IP address.  This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
 - Leave the port alone.  The default ports for sys-botbase are **6000** on Switch and **8000** on 3DS via NTR; do not change these values.
 - Click "Connect".  The gray buttons should become active if you did this correctly.  
