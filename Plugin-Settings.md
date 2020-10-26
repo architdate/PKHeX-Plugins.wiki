@@ -7,7 +7,7 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
 - **GPSSBaseURL**: Base URL for GPSS features.
 - **LatestIP**: Stores the last IP used by LiveHeX.
-- **PrioritizeEvent**: Tries to generate an event Pokémon compatible with the set first.
+- **PrioritizeEvent**: Tries to generate an event Pokémon compatible with the set first. Note that if you have a priority game set, it will look in that game version first.
 - **PrioritizeGame** / **PrioritizeGameVersion**:
     - If **PrioritizeGame** is set to `False`, ALM will ignore **PrioritizeGameVersion** and look for Pokémon encounters starting from the most recent game to the oldest game.
     - If **PrioritizeGame** is set to `True` and **PrioritizeGameVersion** is set to `Any`, ALM will try to generate a Pokémon from the current loaded save game version first before checking other games.
