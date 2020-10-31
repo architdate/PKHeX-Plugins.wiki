@@ -3,7 +3,7 @@
 Yes, CFW is required for any save editing or live editing.
 
 **Can I use this on SXOS?**  
-You might be able to make it to work yourself, but we do not provide any technical support for SXOS.
+Some people have figured out how to get it to run sys-modules. We don't provide any technical support for SXOS so you have to figure it out yourself.
 
 **Should I use the stable builds or the bleeding edge builds?**  
 Stable builds are recommended for most users. Bleeding edge builds are only for experienced users who want to test the latest commits and are able to troubleshoot errors.
