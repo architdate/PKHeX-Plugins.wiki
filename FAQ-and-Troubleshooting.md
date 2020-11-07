@@ -38,7 +38,7 @@ The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundl
 - Restart PKHeX afterwards.
 
 **I am seeing red boxes when I connect with LiveHex.**  
-- On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, or Capturesight. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
+- On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
 
 **When I click "Connect", the program freezes or I get an error about a connection attempt failing.**  
