@@ -1,6 +1,6 @@
 LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
-![](https://user-images.githubusercontent.com/30205550/94997587-c2a57a00-0571-11eb-8926-b79694d80c9b.png)
+![image](https://user-images.githubusercontent.com/30205550/100539932-8c961680-31ff-11eb-99e5-2f17ab12e50f.png)
 
 ## Requirements ##
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
@@ -19,8 +19,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
     - NFC patching is available for SM/USUM; if you connect while the game is minimized or while you are online, LiveHeX will maintain its connectivity while you are in-game even if you are no longer online.
 - Enter your local IP address.  This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
 - Leave the port alone.  The default ports for sys-botbase are **6000** on Switch and **8000** on 3DS via NTR; do not change these values.
-- Click "Connect".  The gray buttons should become active if you did this correctly.  
-![image](https://user-images.githubusercontent.com/30205550/95000645-48342480-0588-11eb-9218-56ce8374d821.png)
+- Click "Connect".  The gray buttons should become active and any Pokémon in your box should appear if you did this correctly.  
 
 ## Features ##
 - **Read on Change Box**: Automatically loads a box from the game when the box is changed in PKHeX.
@@ -30,6 +29,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **Read/Write from Slot**: Self-explanatory.
 - **Read from Offset**: Allows reading a Pokémon from an arbitrary offset in memory.
 - **RAM Editor**: Arbitrary RAM reading/writing. Be careful with this if you do not understand it.
+- **Pointer Lookup**: Arbitrary pointer reading/writing. Be careful with this if you do not understand it.
 
 ## Caveats ##
 - NTR on 3DS can be slow, resulting in red boxes. If you have errors, change the box until it appears properly.
