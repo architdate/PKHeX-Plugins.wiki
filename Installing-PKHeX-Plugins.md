@@ -1,5 +1,5 @@
 ## Installing Stable Releases
-Stable builds are recommended for the vast majority of users. They are are posted on GitHub.
+Stable builds are recommended for the vast majority of users. They are are posted on GitHub. Please note that you must install the correct stable release of PKHeX-Plugins for each stable version of PKHeX. Mismatched plugins will not work.
 
 ### Installation for Dummies  
 This installation method simply requires you to download an exe and run it. If you still cannot get this to work, follow the Standard Installation Instructions.
