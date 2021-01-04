@@ -1,6 +1,8 @@
 ## Installing Stable Releases
 Stable builds are recommended for the vast majority of users. They are are posted on GitHub. Please note that you must install the correct stable release of PKHeX-Plugins for each stable version of PKHeX. Mismatched plugins will not work.
 
+NOTE: The most recent release of PKHeX-Plugins [RC 20.11.28](https://github.com/architdate/PKHeX-Plugins/releases/tag/20.11.28) will not work with PKHeX [version 20.12.30](https://github.com/kwsch/PKHeX/releases/tag/20.12.30). You can only use it with PKHeX version 20.11.28.
+
 ### Installation for Dummies  
 This installation method simply requires you to download an exe and run it. If you still cannot get this to work, follow the Standard Installation Instructions.
 1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
