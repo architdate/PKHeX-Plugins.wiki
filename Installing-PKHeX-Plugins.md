@@ -4,7 +4,7 @@ Stable builds are recommended for the vast majority of users. They are are poste
 NOTE: The most recent release of PKHeX-Plugins [RC 20.11.28](https://github.com/architdate/PKHeX-Plugins/releases/tag/20.11.28) will not work with PKHeX [version 20.12.30](https://github.com/kwsch/PKHeX/releases/tag/20.12.30). You can only use it with PKHeX version 20.11.28.
 
 ### Installation for Dummies  
-This installation method simply requires you to download an exe and run it. If you still cannot get this to work, follow the Standard Installation Instructions.
+This installation method simply requires you to download an exe and run it. This will not work unless the latest stable PKHeX and latest stable PKHeX-Plugins are compatible. If you still cannot get this to work, follow the Standard Installation Instructions.
 1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
 ![](https://user-images.githubusercontent.com/30205550/95658946-a3fc3180-0ae3-11eb-9d92-194effaf8712.png)
 
