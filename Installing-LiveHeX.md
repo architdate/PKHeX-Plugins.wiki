@@ -1,6 +1,6 @@
 LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
-![image](https://user-images.githubusercontent.com/30205550/100539932-8c961680-31ff-11eb-99e5-2f17ab12e50f.png)
+![image](https://user-images.githubusercontent.com/30205550/113495977-d13a0300-94ba-11eb-9da8-720be3d25d58.png)
 
 ## Requirements ##
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
@@ -30,6 +30,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **Read from Offset**: Allows reading a Pokémon from an arbitrary offset in memory.
 - **RAM Editor**: Arbitrary RAM reading/writing. Be careful with this if you do not understand it.
 - **Pointer Lookup**: Arbitrary pointer reading/writing. Be careful with this if you do not understand it.
+- **Block Editor**: Works the same as PKHeX's block editor, except on select blocks such as Raids, Items, and Pokédex.
 
 ## Caveats ##
 - NTR on 3DS can be slow, resulting in red boxes. If you have errors, change the box until it appears properly.
