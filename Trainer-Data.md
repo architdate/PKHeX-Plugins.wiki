@@ -9,7 +9,7 @@ Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
 1. Save the Pokémon file in the `trainers` folder. It should end in an extension like `.pk8`, `.pk7`, `.xk3`, etc.
 1. You can continue to add Pokémon for each game version where you want custom trainer data.
 1. Ensure that `Tools > Auto Legality Mod > Plugin Settings > UseTrainerData` is enabled.
-1. Restart PKHeX.exe
+1. Restart PKHeX.exe.
 1. The mod will now use the trainer data from `trainers` folder. See the Further Notes section below for how the mod selects trainer data to use.
 
 ### Further Notes  
