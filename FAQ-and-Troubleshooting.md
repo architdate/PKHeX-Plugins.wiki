@@ -48,8 +48,9 @@ There is a problem with your connection setup. Ensure that:
 2. Your IP is correct (check Homebrew Menu and press Y).
 3. Your port is 6000 on Switch or 8000 for 3DS (Do not change this!)
 4. Your PC is on the same network as your console.
-5. You are online in-game. If you are on Switch, you can use LAN mode run ldn_mitm.
+5. You are online in-game. If you are on Switch, you can use LAN mode or run ldn_mitm.
 6. Your console is close enough to your router to reduce Wi-Fi errors.
+7. Your router is not dual-band (and if so, it may need a special configuration), and you have tried resetting your router.
 
 **I am getting bad eggs while using sys-botbase version 1.3, 1.4, or 1.5.**  
 The currently recommended version of sys-botbase is [version 1.6](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6). Previous versions contain a bug that is known to cause bad eggs. Remember to restart your Switch after installing a sysmodule.
