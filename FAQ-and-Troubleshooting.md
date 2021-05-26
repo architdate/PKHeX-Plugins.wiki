@@ -52,8 +52,5 @@ There is a problem with your connection setup. Ensure that:
 6. Your console is close enough to your router to reduce Wi-Fi errors.
 7. Your router is not dual-band (and if so, it may need a special configuration), and you have tried resetting your router.
 
-**I am getting bad eggs while using sys-botbase version 1.3, 1.4, or 1.5.**  
-The currently recommended version of sys-botbase is [version 1.6](https://github.com/olliz0r/sys-botbase/releases/tag/v1.6). Previous versions contain a bug that is known to cause bad eggs. Remember to restart your Switch after installing a sysmodule.
-
 **When I try to Generate Living Dex with LiveHex, changing the box overwrites what I had.**  
 You need to disable "Read on Changed Box" so changing the box does not erase the currently loaded mons. Every box must be written individually.
