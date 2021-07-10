@@ -8,6 +8,13 @@ ALM allows adding extra lines in a Showdown set to further customize a Pokémon.
 - TID and SID must both be used to configure custom trainer ID.
     - `TID`: Sets a custom TID. This should be 6 digits for Generation 7 onward and 5 digits otherwise.
     - `SID`: Sets a custom SID. This should be 4 digits for Generation 7 onward and 5 digits otherwise.
+- `Ability`: For more general ways to choose the ability.
+    - `Any`: Any ability is fine.
+    - `First`: Always choose ability 1.
+    - `Second`: Always choose ability 2. May default to ability 1 it's the same and can't be changed.
+    - `NotHidden`: Any ability as long as it's not hidden.
+    - `PossiblyHidden`: Any ability, including the hidden ability if it's the same as ability 1 or 2.
+    - `Hidden`: Always the hidden ability. May default to ability 1 or 2 it's the same and can't be changed.
 
 ### Example Usage
 This set will attempt to create a star shiny JPN-tagged Scorbunny with OT: Jotaro, TID: 444444. SID will not be visible.
