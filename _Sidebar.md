@@ -6,6 +6,7 @@
 **Installation / Configuration**
 * [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins)
 * [Installing LiveHeX](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-LiveHeX)
+   * [Troubleshooting Connection Errors](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors)
 * [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data)
 * [Plugin Settings](https://github.com/architdate/PKHeX-Plugins/wiki/Plugin-Settings)
 
