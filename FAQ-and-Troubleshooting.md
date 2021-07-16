@@ -43,13 +43,13 @@ The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundl
 
 **When I click "Connect", the program freezes or I get an error about a connection attempt failing.**  
 ![image](https://user-images.githubusercontent.com/30205550/94997847-7f4c0b00-0573-11eb-8c7a-9052f736ec6f.png)  
-There is a problem with your connection setup. Ensure that:
-1. You have properly installed sys-botbase or NTR correctly (this includes putting the files in the right place and restarting your console).
+Open Command Prompt and try to ``ping`` your IP. If this fails, you have a problem with your connection setup. These errors can happen if your connection has ended and crashed the bot. Ensure that:
+1. You have properly installed sys-botbase correctly (this includes putting the files in the right place and restarting your Switch).
 2. Your IP is correct (check Homebrew Menu and press Y).
-3. Your port is 6000 on Switch or 8000 for 3DS (Do not change this!)
-4. Your PC is on the same network as your console.
-5. You are online in-game. If you are on Switch, you can use LAN mode or run ldn_mitm.
-6. Your console is close enough to your router to reduce Wi-Fi errors.
+3. Your port is 6000 (DO NOT CHANGE THIS).
+4. Your PC is on the same network as your Switch.
+5. You are either online in-game or running ldn_mitm.
+6. Your Switch is close enough to your router to reduce Wi-Fi errors.  
 7. Your router is not dual-band (and if so, it may need a special configuration), and you have tried resetting your router.
 
 **When I try to Generate Living Dex with LiveHex, changing the box overwrites what I had.**  
