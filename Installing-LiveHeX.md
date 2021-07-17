@@ -1,7 +1,5 @@
 LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
-**This will not work with anything that shifts RAM!** Common causes are Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting the game.
-
 ![image](https://user-images.githubusercontent.com/30205550/113495977-d13a0300-94ba-11eb-9da8-720be3d25d58.png)
 
 ## Requirements ##
@@ -12,6 +10,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **NTR** is required for LiveHeX to communicate with the 3DS. Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option. You may need to use the workaround with Luma3DS 3GX Loader build until a proper release. Make sure you press `X + Y` and select `Enable Debugger`.
 
 ## Starting LiveHeX ##
+- **This will not work with anything that shifts RAM!** Common causes are Edizon's cheat engine (even if no cheats are loaded), Tesla, CaptureSight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting the game. Disable or remove these before you start.
 - Go to ``Options > Settings > Blank Save Version`` and change this to the game you want to connect to.
 - Launch LiveHeXUI through ``Tools > Auto-Legality Mod > Open LiveheX``.
 - You can connect to any of these games as long as Wi-Fi is active.
