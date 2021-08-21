@@ -5,7 +5,7 @@ Showdown sets are the easiest method to use ALM. It is highly recommended that y
 1. Navigate to the [Pokémon Showdown Teambuilder page](https://pokemonshowdown.com/).  
 ![](https://user-images.githubusercontent.com/30205550/95660649-e6773b80-0aee-11eb-9124-9bbf27054b06.png)
 
-1. Create a "New Team" and set the format to "Ubers".  
+1. Create a "New Team" and set the format to "Ubers" or "Anything Goes".  
 ![image](https://user-images.githubusercontent.com/30205550/95660691-21796f00-0aef-11eb-9c3c-a2bec6ccfa39.png)
 
 1. Click on "Add Pokémon" and start building your sets.  Click on "Validate" afterwards to ensure that your Pokémon are legal.
