@@ -22,7 +22,7 @@ There are several ways to import a Showdown set into ALM. If you are importing o
 1. **Import from File**: If you do not have anything copied to clipboard, trying to import with Auto-Legality Mod will ask you to select a file from your computer. This file should be a text file listing multiple consecutive sets. You can also trigger this by holding `Shift` while clicking `Import with Auto-Legality Mod`.
 1. **Import from URL**: To generate Pokémon from a PokePaste or Pastebin URL, copy the URL to clipboard and use `Tools > Auto-Legality Mod > Generate from URL` instead.
 
-## Legalize Active Pokémon / Legalize Active Box
+## Legalize Active Pokémon / Legalize Active Box / Legalize All Boxes
 This option is more difficult to use than Importing Showdown Sets. It looks at the basic information entered for the active Pokémon in the left sidebar and then fills in extra information to make it legal.  This option can be found via `Tools > Auto-Legality Mod > Legalize Active Pokémon`. The characteristics that must be legal before you start are the same as those for Importing Showdown Sets.  
 - Holding `Ctrl` while clicking this option will try to legalize everything in the active box.
 - Holding `Ctrl + Shift` while clicking this option will try to legalize all boxes.
