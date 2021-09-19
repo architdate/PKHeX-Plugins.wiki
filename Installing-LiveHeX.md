@@ -6,7 +6,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
 - You must complete the [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
 - **sys-botbase** is required for LiveHeX to communicate with the Switch.
-  - Download ``sys-botbase.zip`` version 1.8 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/1.8) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+  - Download ``sys-botbase.zip`` version 1.9 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/1.9) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
 - **NTR** is required for LiveHeX to communicate with the 3DS. Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option. You may need to use the workaround with Luma3DS 3GX Loader build until a proper release. Make sure you press `X + Y` and select `Enable Debugger`.
 
 ## Starting LiveHeX ##
