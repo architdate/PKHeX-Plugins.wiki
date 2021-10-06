@@ -1,5 +1,7 @@
 Once you have completed the [Basic Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins), you can optionally choose to set custom Trainer Data. This data is used when Auto-Legality Mod legalizes or imports sets and does not affect base PKHeX behavior.
 
+**Please read the ENTIRE page. If you only have one file in your `trainers` folder, do not ask for help saying it did not work.**
+
 ## Overview and Setup  
 Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
 1. Create a `trainers` folder in the same folder as PKHeX.exe.  
