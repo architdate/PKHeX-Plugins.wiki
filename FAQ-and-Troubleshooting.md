@@ -26,8 +26,11 @@ Make sure that you have unblocked both DLLs and your folder is in a location whe
 **"Legalize Active Pokémon" is not working.**  
 Auto-Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate basic information. Recommendation is to start with Import Showdown Set first by following the [Getting Started with Auto-Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod) page.
 
-**I am getting an error saying "An item with the same key has already been added" when I connect.**  
-This occurs when LiveHeX is unable to detect your game version, and will show "Forced" at the top as a best guess. This usually happens if you are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save) or if you have cheats/mods active. Try booting the game while holding L to disable cheats/mods.
+**I am getting an error saying "An item with the same key has already been added" when I connect in BDSP.**  
+This occurs when LiveHeX is unable to detect your game version, and will show "Forced" at the top as a best guess. This usually happens if:
+- Your console language is not set to English.
+- You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
+- You have cheats/mods active. Try booting the game while holding L to disable cheats/mods.
 
 **I am having an error like "Field not found" or "Method not found" every time I try to legalize a Pokémon.**  
 Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the stable builds. Reinstall in an empty folder using the [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) page. Move the ``trainers`` folder from your old PKHeX directory and discard the rest.
