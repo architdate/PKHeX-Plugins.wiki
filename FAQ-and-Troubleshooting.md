@@ -40,7 +40,7 @@ The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundl
 - If it is a new event Pokémon, wait until a Wonder Card is released on Project Pokémon [Event Gallery](https://projectpokemon.org/home/files/category/2-event-gallery/) or the [Github repository](https://github.com/projectpokemon/EventsGallery)
 - Create an ``mgdb`` folder in the same directory as PKHeX.exe and put new Wonder Cards inside.
 - If it is not an event Pokémon, this may not be possible on the latest stable build.
-- A Wonder Card is NOT a pk8 file; putting pk8 files into this directory will not work.
+- A Wonder Card is NOT a pk8/pb8 file; putting pk8/pb8 files into this directory will not work. The file extension should be wc8/wb8.
 - Restart PKHeX afterwards.
 
 **I am seeing red boxes when I connect with LiveHex.**  
