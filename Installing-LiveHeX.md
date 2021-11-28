@@ -14,8 +14,8 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - Go to ``Options > Settings > Blank Save Version`` and change this to the game you want to connect to.
 - Launch LiveHeXUI through ``Tools > Auto-Legality Mod > Open LiveheX``.
 - You can connect to any of these games as long as Wi-Fi is active.
-    - Connecting should work if you are online in-game. This is the recommended method.
-    - It will work at any time on Switch if ldn_mitm is installed or if you are in native LAN mode on SWSH. To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``.
+    - For SWSH, connecting requires you to be connected to online in-game. Alternatively, you can connect at any time if ldn_mitm is installed or if you are in native LAN mode. To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``.
+    - BDSP and LGPE should allow connecting at any time.
     - 3DS games additionally allow connecting while on the "Continue" screen at start or while the game is minimized and you are zoomed out to the Home screen.
     - NFC patching is available for SM/USUM; if you connect while the game is minimized or while you are online, LiveHeX will maintain its connectivity while you are in-game even if you are no longer online.
 - Enter your local IP address.  This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
