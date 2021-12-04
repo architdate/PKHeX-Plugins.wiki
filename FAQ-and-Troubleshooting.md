@@ -32,7 +32,7 @@ Auto-Legality Mod does not create legal sets for you; it takes the bare minimum 
 
 **I am getting an error saying "An item with the same key has already been added" when I connect in BDSP.**  
 This occurs when LiveHeX is unable to detect your game version, and will show "Forced" at the top as a best guess. This usually happens if:
-- Your console language is not set to English.
+- You are not on the latest release. Reinstall the plugins.
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
 - You have cheats/mods active. Try booting the game while holding L to disable cheats/mods.
 
