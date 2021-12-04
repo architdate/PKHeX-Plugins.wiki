@@ -1,6 +1,6 @@
 LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield and BDSP, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
-![image](https://user-images.githubusercontent.com/30205550/113495977-d13a0300-94ba-11eb-9da8-720be3d25d58.png)
+![image](https://user-images.githubusercontent.com/30205550/144690543-8944dd2c-228a-40c7-8989-a5dc797ca28f.png)
 
 ## Requirements ##
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
@@ -31,6 +31,10 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **Read from Offset**: Allows reading a Pokémon from an arbitrary offset in memory.
 - **RAM Editor**: Arbitrary RAM reading/writing. Be careful with this if you do not understand it.
 - **Pointer Lookup**: Arbitrary pointer reading/writing. Be careful with this if you do not understand it.
+    - Copy Address: Copies the heap address that the pointer resolves to. Hold `ctrl` and click to get absolute, heap, and heap base addresses.
+    - Edit RAM: Opens a window to edit the RAM at the specified pointer. This uses the `Size` setting from the RAM Editor section. This window also allows for automatically refreshing the bytes at the address of interest.
+    - Read Pointer: `Size` needs to be set to the size of a Pokémon. Attempts to read the pointer for a Pokémon and loads it into the editing panel of PKHeX if it exists.
+- **RAM Config**: Tells LiveHeX to treat the addresses as heap, main, or absolute addresses. For example, setting this to Absolute allows the "RAM Editor" section to read addresses as if they are absolute rather than relative to heap.
 - **Block Editor**: Works the same as PKHeX's block editor, except on select blocks such as Raids, Items, and Pokédex.
 
 ## Caveats ##
