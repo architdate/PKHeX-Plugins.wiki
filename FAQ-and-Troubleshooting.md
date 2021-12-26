@@ -34,7 +34,7 @@ Auto-Legality Mod does not create legal sets for you; it takes the bare minimum 
 This occurs when LiveHeX is unable to detect your game version, and will show "Forced" at the top as a best guess. This usually happens if:
 - You are not on the latest release. Reinstall the plugins.
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
-- You have cheats/mods active. Try booting the game while holding L to disable cheats/mods.
+- You have cheats/mods or something else causing RAM shift active. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 
 **I am having an error like "Field not found" or "Method not found" every time I try to legalize a Pokémon.**  
 Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the stable builds. Reinstall in an empty folder using the [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) page. Move the ``trainers`` folder from your old PKHeX directory and discard the rest.
