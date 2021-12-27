@@ -36,6 +36,11 @@ This occurs when LiveHeX is unable to detect your game version, and will show "F
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
 - You have cheats/mods or something else causing RAM shift active. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 
+**I am seeing red boxes when I connect with LiveHex.**  
+In some cases: **I connect without any errors, and I see completely blank boxes.**
+- On Switch, this means your RAM is displaced due to cheats, mods, or programs ilke CaptureSight and Tesla. See the issue above for the solution.
+- On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
+
 **I am having an error like "Field not found" or "Method not found" every time I try to legalize a Pokémon.**  
 Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the stable builds. Reinstall in an empty folder using the [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) page. Move the ``trainers`` folder from your old PKHeX directory and discard the rest.
 
@@ -46,11 +51,6 @@ The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundl
 - If it is not an event Pokémon, this may not be possible on the latest stable build.
 - A Wonder Card is NOT a pk8/pb8 file; putting pk8/pb8 files into this directory will not work. The file extension should be wc8/wb8.
 - Restart PKHeX afterwards.
-
-**I am seeing red boxes when I connect with LiveHex.**  
-In some cases: **I connect without any errors, and I see completely blank boxes.**
-- On Switch, this means your RAM is displaced. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting up the game. Once you have made those changes, reboot your Switch and try again.
-- On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
 
 **When I click "Connect", the program freezes or I get an error about a connection attempt failing.**  
 ![image](https://user-images.githubusercontent.com/30205550/94997847-7f4c0b00-0573-11eb-8c7a-9052f736ec6f.png)  
