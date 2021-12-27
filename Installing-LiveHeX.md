@@ -8,6 +8,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - **sys-botbase** is required for LiveHeX to communicate with the Switch.
   - Download ``sys-botbase.zip`` version 2.0 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/2.0) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
 - **NTR** is required for LiveHeX to communicate with the 3DS. Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option. You may need to use the workaround with Luma3DS 3GX Loader build until a proper release. Make sure you press `X + Y` and select `Enable Debugger`.
+- On Switch, you should not be running anything that might cause a RAM shift such as cheats (e.g. via Edizon or Tesla), layeredfs mods, or CaptureSight. Remove these programs and reboot if you encounter problems, or open the game while holding L.
 
 ## Starting LiveHeX ##
 - **This will not work with anything that shifts RAM!** Common causes are Edizon's cheat engine (even if no cheats are loaded), Tesla, CaptureSight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting the game. Disable or remove these before you start.
