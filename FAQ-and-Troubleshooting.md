@@ -37,9 +37,11 @@ This occurs when LiveHeX is unable to detect your game version, and will show "F
 - You have cheats/mods or something else causing RAM shift active. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 
 **I am seeing red boxes when I connect with LiveHex.**  
-In some cases: **I connect without any errors, and I see completely blank boxes.**
 - On Switch, this means your RAM is displaced due to cheats, mods, or programs ilke CaptureSight and Tesla. See the issue above for the solution.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
+
+**I connect without any errors, and I see completely blank boxes.**  
+This can be due to the same problem as what causes red boxes, but can additionally occur if your device and computer are on different bands of s dual-banded router. Put them both on the same band, and if one does not work, try the other band.
 
 **I am having an error like "Field not found" or "Method not found" every time I try to legalize a Pokémon.**  
 Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the stable builds. Reinstall in an empty folder using the [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) page. Move the ``trainers`` folder from your old PKHeX directory and discard the rest.
