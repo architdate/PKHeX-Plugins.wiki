@@ -9,7 +9,6 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 
 ### Customization  
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
-- **PrioritizeEvent**: Tries to generate an event Pokémon compatible with the set first. Note that if you have a priority game set, it will look in that game version first.
 - **PrioritizeGame** / **PrioritizeGameVersion**:
     - If **PrioritizeGame** is set to `False`, ALM will ignore **PrioritizeGameVersion** and look for Pokémon encounters starting from the most recent game to the oldest game.
     - If **PrioritizeGame** is set to `True` and **PrioritizeGameVersion** is set to `Any`, ALM will try to generate a Pokémon from the current loaded save game version first before checking other games.
@@ -19,6 +18,7 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 - **SetMatchingBalls**: Attempts to match a Poké Ball to the color of the Pokémon when legalizing. Nonshiny Pokémon colors are based on the Pokédex color, while shiny Pokémon colors are implemented specially for ALM.
 
 ### Legality  
+- **PrioritizeEncounter**: Allows the user to set a custom priority order of encounters that will be used to generate Pokémon.
 - **EnableEasterEggs**: Produces an Easter Egg Pokémon if the provided set is illegal.
 - **SetRandomTracker**: If enabled, ALM will randomize a HOME tracker for every Pokémon. It is still recommended to put the Pokémon in HOME manually so it can be assigned a legitimate tracker.
 - ** Timeout**: Maximum time in seconds to try a Pokémon set. This prevents the plugin from hanging on bad sets, but can fail to generate extremely niche sets if set to low.
