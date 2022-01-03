@@ -8,7 +8,7 @@ Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
 ![](https://user-images.githubusercontent.com/30205550/94996801-3c3a6980-056c-11eb-887f-c0e511e2b738.gif)
 1. Either create a Pokémon in PKHeX or use existing Pokémon files from every game of interest. 
    - If you are editing a Pokémon from scratch, change the `Origin Game` on the `Met` tab to the game you want custom Trainer Data for and edit in your desired trainer details. The Pokémon does not need to be legal. It does not need to be from the original generation.
-   - If you want to match console region data for 3DS games in Gen 6 or Gen 7, you should set this up as a pk6 or pk7.
+   - If you want to match console region data for 3DS games in Gen 6 or Gen 7, you should set this up as a pk6 or pk7. Console region data must be legal (correct country/subregion in a matching 3DS Region).
 1. Save the Pokémon file in the `trainers` folder. It should end in an extension like `.pk8`, `.pk7`, `.xk3`, etc.
 1. You can continue to add Pokémon for each game version where you want custom trainer data.
 1. Ensure that `Tools > Auto Legality Mod > Plugin Settings > UseTrainerData` is enabled.
