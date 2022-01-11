@@ -37,4 +37,6 @@ Jolly Nature
 ## Batch Editor (Advanced)
 PKHex-Plugins allows adding Batch Editor options to Showdown sets in the same manner.  For example, the line `.RibbonEffort=true` can be added to a set in the same manner as extra ALM Showdown lines to request that the generated Pokémon come with the Effort Ribbon.
 
+Batch commands need to be added before the moves; after all the moves are parsed, the set is considered "complete."
+
 Batch Editor usage will not be covered in greater detail. We recommend you read the [Batch Editor Guide](https://projectpokemon.org/tutorials/save-editing/using-pkhex/how-to-use-the-batch-editor-in-pkhex-r77/) for how this works.
