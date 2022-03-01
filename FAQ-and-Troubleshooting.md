@@ -44,7 +44,7 @@ This occurs when LiveHeX is unable to detect your game version, and will show "F
 This can be due to the same problem as what causes red boxes, but can additionally occur if your console and computer are on different bands of a dual-banded router. Put them both on the same band, and if one does not work, try the other band.
 
 **I am having an error like "Field not found" or "Method not found" every time I try to legalize a Pokémon.**  
-Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the stable builds. Reinstall in an empty folder using the [Installing PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) page. Move the ``trainers`` folder from your old PKHeX directory and discard the rest.
+Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the correct, matching stable builds. If there is not a release of PKHeX-Plugins for the current stable version of PKHeX, then wait for a new release.
 
 **I can't legalize a newly released Pokémon.**  
 The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundled into stable releases.
