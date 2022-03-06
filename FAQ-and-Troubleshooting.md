@@ -43,8 +43,11 @@ This occurs when LiveHeX is unable to detect your game version, and will show "F
 **I connect without any errors, and I see completely blank boxes.**  
 This can be due to the same problem as what causes red boxes, but can additionally occur if your console and computer are on different bands of a dual-banded router. Put them both on the same band, and if one does not work, try the other band.
 
-**I am having an error like "Field not found" or "Method not found" every time I try to legalize a Pokémon.**  
-Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the correct, matching stable builds. If there is not a release of PKHeX-Plugins for the current stable version of PKHeX, then wait for a new release.
+**I am having an error like "Field not found" or "Method not found" every time I try to legalize or generate a Pokémon.**  
+Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the correct, matching stable builds. You can revert to older builds of PKHeX by selecting the dropdown from the [Download page on Project Pokémon](https://projectpokemon.org/home/files/file/1-pkhex/). If there is not a release of PKHeX-Plugins for the current stable version of PKHeX and a newer version is required due to game updates, then wait for a new release.
+
+![image](https://user-images.githubusercontent.com/30205550/156934446-68eea381-50b4-4b73-a69f-7cc9f692bec2.png)
+
 
 **I can't legalize a newly released Pokémon.**  
 The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundled into stable releases.
