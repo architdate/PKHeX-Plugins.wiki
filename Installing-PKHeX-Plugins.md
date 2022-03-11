@@ -4,6 +4,11 @@ Stable builds are recommended for the vast majority of users. They are are poste
 ### Updating  
 Redo the installation in a new, empty folder. Move the ``trainers`` folder from your old PKHeX directory and discard the rest.
 
+### Installing Older Releases  
+Older versions of PKHeX-Plugins require matching older versions of PKHeX. You can revert to older builds of PKHeX by selecting the dropdown from the [Download page on Project Pokémon](https://projectpokemon.org/home/files/file/1-pkhex/). If there is not a release of PKHeX-Plugins for the current stable version of PKHeX and a newer version is required due to game updates, then wait for a new release.
+
+![image](https://user-images.githubusercontent.com/30205550/156934446-68eea381-50b4-4b73-a69f-7cc9f692bec2.png)
+
 ### Installation for Dummies  
 This installation method simply requires you to download an exe and run it. This will not work unless the latest stable PKHeX and latest stable PKHeX-Plugins are compatible. If you still cannot get this to work, follow the Standard Installation Instructions.
 1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
