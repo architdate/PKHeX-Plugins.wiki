@@ -30,7 +30,7 @@ Go into `PKHeX > Options > Settings` and change `Startup > PluginLoadMethod` to 
 **"Legalize Active Pokémon" is not working.**  
 Auto-Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate basic information. Recommendation is to start with Import Showdown Set first by following the [Getting Started with Auto-Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod) page.
 
-**I am getting an error saying "An item with the same key has already been added" when I connect in BDSP.**  
+**I am getting an error saying "An item with the same key has already been added" when I connect.**  
 This occurs when LiveHeX is unable to detect your game version, and will show "Forced" at the top as a best guess. This usually happens if:
 - You are not on the latest release. Reinstall the plugins.
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
