@@ -2,6 +2,9 @@ This guide demonstrates the simplest ways to use Auto-Legality Mod (ALM) to gene
 
 ## Creating Showdown Sets
 Showdown sets are the easiest method to use ALM. It is highly recommended that you learn to create a Showdown set.
+
+Since Legends: Arceus is not supported on Showdown, you will have to adapt a set from the other formats. You can use `Alpha: Yes` to request that a Pokémon be generated as an alpha.  
+
 1. Navigate to the [Pokémon Showdown Teambuilder page](https://play.pokemonshowdown.com/teambuilder).  
 ![](https://user-images.githubusercontent.com/30205550/95660649-e6773b80-0aee-11eb-9124-9bbf27054b06.png)
 
