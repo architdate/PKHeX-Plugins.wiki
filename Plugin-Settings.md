@@ -20,7 +20,6 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 ### Legality  
 - **PrioritizeEncounter**: Allows the user to set a custom priority order of encounters that will be used to generate Pokémon.
 - **EnableEasterEggs**: Produces an Easter Egg Pokémon if the provided set is illegal.
-- **SetRandomTracker**: If enabled, ALM will randomize a HOME tracker for every Pokémon. It is still recommended to put the Pokémon in HOME manually so it can be assigned a legitimate tracker.
 - ** Timeout**: Maximum time in seconds to try a Pokémon set. This prevents the plugin from hanging on bad sets, but can fail to generate extremely niche sets if set to low.
 - **UseXOROSHIRO**: Generates legal nonshiny raid Pokémon based on the game's RNG. Due to the restrictions of Xoroshiro, Pokémon IVs will very likely be imperfect and then Hyper Trained afterwards.
 
