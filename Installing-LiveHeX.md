@@ -6,22 +6,23 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
 - You must complete the [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
 - **sys-botbase** is required for LiveHeX to communicate with the Switch.
-  - Download ``sys-botbase.zip`` version 2.2 from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v2.2) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
-- **NTR** is required for LiveHeX to communicate with the 3DS. Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option. You may need to use the workaround with Luma3DS 3GX Loader build until a proper release. Make sure you press `X + Y` and select `Enable Debugger`. You can also enable the debugger through Rosalina by pressing `L + DDOWN + SELECT` and go to `Debugger options... > Enable debugger`.
-- On Switch, you should not be running anything that might cause a RAM shift such as cheats (e.g. via Edizon or Tesla), layeredfs mods, or CaptureSight. Remove these programs and reboot if you encounter problems, or open the game while holding L.
+  - Download the latest version of ``sys-botbase.zip`` from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v2.2) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+- **NTR** is required for LiveHeX to communicate with the 3DS.
+  - Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option. You may need to use the workaround with Luma3DS 3GX Loader build until a proper release.
+  - Make sure you press `X + Y` and select `Enable Debugger`. You can also enable the debugger through Rosalina by pressing `L + DDOWN + SELECT` and go to `Debugger options... > Enable debugger`.
+- On Switch, you should not be running anything that might cause a RAM shift such as cheats (e.g. via Edizon or Tesla), layeredfs mods, or CaptureSight. Remove these programs and reboot if you encounter problems, or open the game while holding L. You can temporarily disable all Atmosphère cheats by holding L while booting the game. Disable or remove these before you start.
 
 ## Starting LiveHeX ##
-- **This will not work with anything that shifts RAM!** Common causes are Edizon's cheat engine (even if no cheats are loaded), Tesla, CaptureSight, or layeredFS / game mods. You can temporarily disable all Atmosphère cheats by holding L while booting the game. Disable or remove these before you start.
-- Go to ``Options > Settings > Blank Save Version`` and change this to the game you want to connect to.
+- In PKHeX, go to ``Options > Settings > Blank Save Version`` and change this to the game you want to connect to.
 - Launch LiveHeXUI through ``Tools > Auto-Legality Mod > Open LiveheX``.
+- Enter your local IP address. This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
+- Verify the port. The default ports for sys-botbase are **6000** on Switch and **8000** on 3DS via NTR; do not change these values.
+- If you choose to use USB-Botbase, follow the [setup instructions](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 - You can connect to any of these games as long as Wi-Fi is active.
     - For SWSH, connecting requires you to be connected to online in-game. Alternatively, you can connect at any time if ldn_mitm is installed or if you are in native LAN mode. To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``.
     - BDSP and LGPE should allow connecting at any time. LGPE editing may require you to not be looking at your box.
     - 3DS games allow connecting while connected online in-game, on the "Continue" screen at start, while the game is minimized and you are zoomed out to the Home screen.
     - NFC patching is available for SM/USUM; if you connect while the game is minimized or while you are online, LiveHeX will maintain its connectivity while you are in-game even if you are no longer online.
-- Enter your local IP address. This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
-- Verify the port. The default ports for sys-botbase are **6000** on Switch and **8000** on 3DS via NTR; do not change these values.
-- If you choose to use USB-Botbase, follow the [setup instructions](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 - Click "Connect".  The gray buttons should become active and any Pokémon in your box should appear if you did this correctly.  
 
 ## Features ##
