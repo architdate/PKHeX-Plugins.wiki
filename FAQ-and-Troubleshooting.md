@@ -36,6 +36,7 @@ This occurs when LiveHeX is unable to detect your game version. This usually hap
 - You are not on the latest release. Reinstall the plugins.
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
 - You have cheats/mods or something else causing RAM shift active. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
+- A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 
 **I am seeing red boxes when I connect with LiveHex.**  
 - On Switch, this means your RAM is displaced due to cheats, mods, or programs ilke CaptureSight and Tesla. See the issue above for the solution.
