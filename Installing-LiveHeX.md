@@ -44,3 +44,4 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - NTR on 3DS can be slow, resulting in red boxes. If you have errors, change the box until it appears properly.
 - LGPE does not support adding or deleting Pokémon since it is a list. You should only replace existing Pokémon.
 - SV Raid and item editing require a save and reboot to take effect in game.
+- SV version 1.0.0 is not supported. Only versions 1.0.1 and later will work.
