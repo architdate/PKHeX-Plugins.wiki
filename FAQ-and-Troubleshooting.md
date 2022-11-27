@@ -31,7 +31,8 @@ Go into `PKHeX > Options > Settings` and change `Startup > PluginLoadMethod` to 
 Auto-Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate basic information. Recommendation is to start with Import Showdown Set first by following the [Getting Started with Auto-Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod) page.
 
 **I am getting an error saying "An item with the same key has already been added" when I connect.**  
-This occurs when LiveHeX is unable to detect your game version, and will show "Forced" at the top as a best guess. This usually happens if:
+**I am getting bad reads and the top of the window says "Forced" for the game version.**  
+This occurs when LiveHeX is unable to detect your game version. This usually happens if:
 - You are not on the latest release. Reinstall the plugins.
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
 - You have cheats/mods or something else causing RAM shift active. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
