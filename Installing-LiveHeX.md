@@ -1,4 +1,4 @@
-LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, Brilliant Diamond/Shining Pearl, and Legends: Arceus, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
+LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of box Pokémon. This is optimized for use in Sword/Shield, Brilliant Diamond/Shining Pearl, Legends: Arceus, and Scarlet/Violet, but has limited use with Generation 6-7 on 3DS (via NTR) and with LGPE on Switch. 
 
 ![image](https://user-images.githubusercontent.com/30205550/144690543-8944dd2c-228a-40c7-8989-a5dc797ca28f.png)
 
@@ -43,3 +43,4 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 ## Caveats ##
 - NTR on 3DS can be slow, resulting in red boxes. If you have errors, change the box until it appears properly.
 - LGPE does not support adding or deleting Pokémon since it is a list. You should only replace existing Pokémon.
+- SV Raid and item editing require a save and reboot to take effect in game.
