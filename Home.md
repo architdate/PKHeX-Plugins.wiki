@@ -2,7 +2,7 @@
 
 PKHeX Plugins add additional utilities to [PKHeX](https://github.com/kwsch/pkhex). Notable features include:
 - **Auto-Legality Mod**: Generates PKHeX-legal Pokémon from basic set information
-- **LiveHeX**: Allows over-the-air live editing of boxes in Gen 6-8 Pokémon games (requires CFW on your console)
+- **LiveHeX**: Allows over-the-air live editing of boxes in Gen 6-9 Pokémon games (requires CFW on your console)
 - **Generate Living Dex**: Fills boxes with a full, legal Pokédex.
 - **Generate Smogon Sets**: Generates legal versions of all sets from the [Smogon StrategyDex](https://www.smogon.com/dex/) when provided a generation and Pokémon.
 - **PKSM and GPSS Tools**
