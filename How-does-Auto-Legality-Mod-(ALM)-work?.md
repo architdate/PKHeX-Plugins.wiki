@@ -16,4 +16,5 @@ A Pokémon's trainer details (OT and TID) can be pulled from a directory of trai
     * Generation 8 SWSH Max Raid and Max Lair Pokémon will generate using Xoroshiro RNG, which act like PID/IV combos in older generations. This can be disabled in settings for less legality and more convenience.
     * Generation 8 SWSH Overworld Pokémon generate using Xoroshiro RNG. This is enforced by PKHeX and cannot be disabled.
     * Generation 8 BDSP Egg Pokémon will generate using Xorshift RNG. Most eggs will be 5 IV as a result.
+    * Generation 9 SV Tera Raid Pokémon will generate using Xoroshiro RNG similar to SWSH Max Raids.
 * The priority of games for which the mod searches for encounters is from newest to oldest. This can be changed under the plugin settings.
