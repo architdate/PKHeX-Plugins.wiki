@@ -16,21 +16,13 @@ This installation method simply requires you to download an exe and run it.
 1. Double-click `almsetup_stable.exe`. Allow the program to run.
 1. This should install stable PKHeX-Plugins properly and complete all other tasks required.
 
-### Installing Older Releases (or if automatic installation does not work)  
-PKHeX-Plugins only works with the matching version of PKHeX. This is how you can check that the versions are the same.
-1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file.
-    ![image](https://user-images.githubusercontent.com/30205550/216202504-930626f0-7572-4ea3-8b38-ad065d383c60.png)  
-2. Go to the PKHeX [Download](https://projectpokemon.org/home/files/file/1-pkhex/) page and find the matching version from the drop-down. Click to change to that version and then download it.
-    ![image](https://user-images.githubusercontent.com/30205550/216208298-31595015-23ab-43fa-ad71-413c10854349.png)  
-
-
-3. Follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation) guide from step #3 onward.
-
-### Manual Installation  
+### Manual Installation or Installing Older Releases  
 These are the installation instructions for manually installing the plugins.  
-1. Download the latest stable PKHeX release from [Project Pokémon](https://projectpokemon.org/home/files/file/1-pkhex/).
-1. Download the latest stable PKHeX-Plugins release from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
-![](https://user-images.githubusercontent.com/30205550/94995652-35f4bf00-0565-11eb-8717-1bf7cbfd54a8.png)
+PKHeX-Plugins only works with the matching version of PKHeX. This is how you can check that the versions are the same.
+1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file. Do not download the source code.
+    ![image](https://user-images.githubusercontent.com/30205550/216202504-930626f0-7572-4ea3-8b38-ad065d383c60.png)  
+1. Go to the PKHeX [Download](https://projectpokemon.org/home/files/file/1-pkhex/) page and find the matching version from the drop-down. Click to change to that version and then download it.
+    ![image](https://user-images.githubusercontent.com/30205550/216208298-31595015-23ab-43fa-ad71-413c10854349.png)  
 
 1. Right-click and extract the PKHeX archive to a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in any folder named "OneDrive" or in any system location such as System32.
 1. Create a new folder named `plugins` in the same directory as `PKHeX.exe`.  
