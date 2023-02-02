@@ -9,7 +9,12 @@ This installation method simply requires you to download an exe and run it.
 - If PKHeX-Plugins is not yet available, [install an older release](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#installing-older-releases).  
 
 1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
-![](https://user-images.githubusercontent.com/30205550/95658946-a3fc3180-0ae3-11eb-9d92-194effaf8712.png)
+   ![](https://user-images.githubusercontent.com/30205550/95658946-a3fc3180-0ae3-11eb-9d92-194effaf8712.png)  
+
+1. Put `almsetup_stable.exe` in a clean, empty folder. Be sure that you are in a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in OneDrive or in any system location such as System32.
+1. **Warning**: The next step will close all open PKHeX windows. Save your progress before continuing.
+1. Double-click `almsetup_stable.exe`. Allow the program to run.
+1. This should install stable PKHeX-Plugins properly and complete all other tasks required.
 
 ### Installing Older Releases (or if automatic installation does not work)  
 PKHeX-Plugins only works with the matching version of PKHeX. This is how you can check that the versions are the same.
@@ -19,11 +24,6 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
     ![image](https://user-images.githubusercontent.com/30205550/216204626-edc79fe9-b05f-4757-ae3f-ced816a3f354.png)  
 
 3. Follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation) guide (every single step, including UNBLOCKING THE PLUGINS).
-
-1. Put `almsetup_stable.exe` in a clean, empty folder. Be sure that you are in a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in OneDrive or in any system location such as System32.
-1. **Warning**: The next step will close all open PKHeX windows. Save your progress before continuing.
-1. Double-click `almsetup_stable.exe`. Allow the program to run.
-1. This should install stable PKHeX-Plugins properly and complete all other tasks required.
 
 ### Manual Installation  
 These are the installation instructions for manually installing the plugins.  
