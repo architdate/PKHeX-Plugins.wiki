@@ -5,7 +5,7 @@ To update, simply redo the installation in a new, empty folder. Move the ``train
 
 ### Automatic Installation (only if latest release matches latest PKHeX)  
 This installation method simply requires you to download an exe and run it.  
-- If you still cannot get this to work and both latest versions are the same, follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#manual-installation).  
+- If you still cannot get this to work or if both latest versions are not the same, follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#manual-installation).  
 - If PKHeX-Plugins is not yet available, [install an older release](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#installing-older-releases-or-if-automatic-installation-does-not-work).  
 
 1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
@@ -31,7 +31,7 @@ These are the installation instructions for manually installing the plugins.
 1. Download the latest stable PKHeX-Plugins release from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
 ![](https://user-images.githubusercontent.com/30205550/94995652-35f4bf00-0565-11eb-8717-1bf7cbfd54a8.png)
 
-1. Right-click and extract the PKHeX archive to a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in OneDrive or in any system location such as System32.
+1. Right-click and extract the PKHeX archive to a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in any folder named "OneDrive" or in any system location such as System32.
 1. Create a new folder named `plugins` in the same directory as `PKHeX.exe`.  
 ![](https://user-images.githubusercontent.com/30205550/94995896-e57e6100-0566-11eb-9d99-04ead93a0aa6.gif)
 
