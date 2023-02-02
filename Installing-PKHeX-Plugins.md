@@ -1,9 +1,9 @@
-## Installing Stable Releases
+# Installing Stable Releases
 Stable builds are recommended for the vast majority of users. They are are posted on GitHub. Please note that you must install the correct stable release of PKHeX-Plugins for each stable version of PKHeX. Mismatched plugins will not work.
 
 To update, simply redo the installation in a new, empty folder. Move the ``trainers`` folder along with any other folders from your PKHeX installation from your old PKHeX directory and discard the rest.
 
-### Installing Older Releases  
+## Installing Older Releases  
 PKHeX-Plugins only works with the matching version of PKHeX. This is how you can check that the versions are the same.
 1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file.
     ![image](https://user-images.githubusercontent.com/30205550/216202504-930626f0-7572-4ea3-8b38-ad065d383c60.png)  
@@ -24,7 +24,7 @@ This installation method simply requires you to download an exe and run it.
 1. Double-click `almsetup_stable.exe`. Allow the program to run.
 1. This should install stable PKHeX-Plugins properly and complete all other tasks required.
 
-### Standard Installation Instructions  
+## Standard Installation Instructions  
 These are the installation instructions for manually installing the plugins.  
 1. Download the latest stable PKHeX release from [Project Pokémon](https://projectpokemon.org/home/files/file/1-pkhex/).
 1. Download the latest stable PKHeX-Plugins release from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
@@ -52,10 +52,10 @@ These are the installation instructions for manually installing the plugins.
 
 1. You may optionally choose to set up custom [Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data).
 
-## Installing Bleeding Edge Releases
+# Installing Bleeding Edge Releases
 **This is for testing new features only. NOT RECOMMENDED FOR GENERAL USE. DO NOT PROCEED UNLESS YOU ARE WILLING TO ACCEPT ERRORS.** Revert to stable builds if problems arise.
 1. To test PKHeX-Plugins on the latest commit, you must build the plugins yourself. If you do not know how to do this, this is likely not the release for you.
 1. Bleeding Edge PKHeX-Plugins should be paired with the [Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) of PKHeX.
 
-## Updating PKHeX-Plugins  
+# Updating PKHeX-Plugins  
 Follow any of the methods for installing. If you have problems using your original directory, start over with the steps below in a new, clean folder. Reusing old files can cause conflicts.
