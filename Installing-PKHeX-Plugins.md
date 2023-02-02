@@ -18,7 +18,7 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 2. Go to the PKHeX [Download](https://projectpokemon.org/home/files/file/1-pkhex/) page and find the matching version from the drop-down. Click to change to that version and then download it.
     ![image](https://user-images.githubusercontent.com/30205550/216204626-edc79fe9-b05f-4757-ae3f-ced816a3f354.png)  
 
-3. Follow the [Standard Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#standard-installation-instructions) guide (every single step, including UNBLOCKING THE PLUGINS).
+3. Follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation) guide (every single step, including UNBLOCKING THE PLUGINS).
 
 1. Put `almsetup_stable.exe` in a clean, empty folder. Be sure that you are in a location where you have permissions. Good locations are within your Documents folder or on your Desktop. Do not place this folder in OneDrive or in any system location such as System32.
 1. **Warning**: The next step will close all open PKHeX windows. Save your progress before continuing.
