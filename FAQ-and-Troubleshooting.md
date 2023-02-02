@@ -50,10 +50,14 @@ The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundl
 - Restart PKHeX afterwards.
 
 
-
 **When I click "Connect", the program freezes or I get an error about a connection attempt failing.**  
 ![image](https://user-images.githubusercontent.com/30205550/94997847-7f4c0b00-0573-11eb-8c7a-9052f736ec6f.png)  
 Please carefully review the [Troubleshooting Connection Errors](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors) page.
 
 **When I try to Generate Living Dex with LiveHex, changing the box overwrites what I had.**  
 You need to disable "Read on Changed Box" so changing the box does not erase the currently loaded mons. Every box must be written individually.
+
+## I have read all of this, but nothing is working.  
+- If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/architdate/PKHeX-Plugins#support-server).
+- Ask any PKHeX-Plugins questions in **#alm-livehex-help**. You can unlock access to this channel by reading very carefully. Asking for help in this channel is a confirmation that you know what is on this page. Please state what you have already tried from the Wiki.
+    * The unlock word is `world` but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `hawks`, you would type `!unlock hawks`.)
