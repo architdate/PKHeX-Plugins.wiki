@@ -50,4 +50,4 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 1. Bleeding Edge PKHeX-Plugins should be paired with the [Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) of PKHeX.
 
 ## More Help  
-If you have followed everything on this page and still cannot get your installation to work, visit the [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) section to learn how to get more help.
+If you have followed everything on this page and still cannot get your installation to work, visit the [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) for more help.
