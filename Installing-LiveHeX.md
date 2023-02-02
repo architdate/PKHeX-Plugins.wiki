@@ -45,3 +45,6 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - LGPE does not support adding or deleting Pokémon since it is a list. You should only replace existing Pokémon.
 - SV Raid and item editing require a save and reboot to take effect in game.
 - SV version 1.0.0 is not supported. Only versions 1.0.1 and later will work.
+
+## My LiveHeX is still not working!  
+If you have read everything on this page, visit the [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) section to learn how to get more help.
