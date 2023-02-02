@@ -57,10 +57,9 @@ The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundl
 - For new Pokémon GO Pokémon, you can build [PGET](https://github.com/projectpokemon/PoGoEncTool) and extract the pkl files to put in the same folder as PKHeX.exe. Remove these pkl files when a new stable PKHeX is released.
 - Restart PKHeX afterwards.
 
-
 **When I click "Connect", the program freezes or I get an error about a connection attempt failing.**  
 ![image](https://user-images.githubusercontent.com/30205550/94997847-7f4c0b00-0573-11eb-8c7a-9052f736ec6f.png)  
-Please carefully review the [Troubleshooting Connection Errors](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors) page.
+Please carefully review the [Troubleshooting Connection Errors for sys-botbase](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors) page or [Troubleshooting Connection Errors for USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection#troubleshooting) depending on what you are using.
 
 **When I try to Generate Living Dex with LiveHex, changing the box overwrites what I had.**  
 You need to disable "Read on Changed Box" so changing the box does not erase the currently loaded mons. Every box must be written individually.
