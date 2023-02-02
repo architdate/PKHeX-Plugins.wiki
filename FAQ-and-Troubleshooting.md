@@ -38,6 +38,11 @@ This occurs when LiveHeX is unable to detect your game version. This usually hap
 **I connect without any errors, and I see completely blank boxes.**  
 This can be due to the same problem as what causes red boxes, but can additionally occur if your console and computer are on different bands of a dual-banded router. Put them both on the same band, and if one does not work, try the other band. If you see "Forced" version, follow the instructions for that problem instead.
 
+**I cannot use the automatic installation because it says my files are in OneDrive.**  
+You cannot have "OneDrive" in the path where your files exist. The current path will appear at the top of the window when you attempt the automatic installation.  
+    ![image](https://user-images.githubusercontent.com/30205550/216226152-bcba90ca-d70b-440c-8605-96c01e672b64.png)  
+Move your files somewhere else, or you can look up how to disable OneDrive. [Here is an example guide.](https://www.thewindowsclub.com/how-to-remove-a-folder-from-onedrive)
+
 **I am having an error like "Field not found" or "Method not found" every time I try to legalize or generate a Pokémon.**  
 Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the correct, matching stable builds. Refer to the [Installing Older Releases](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#installing-older-releases-or-if-automatic-installation-does-not-work) section on the installation page.
 
