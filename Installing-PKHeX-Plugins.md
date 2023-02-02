@@ -8,7 +8,8 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file.
     ![image](https://user-images.githubusercontent.com/30205550/216202504-930626f0-7572-4ea3-8b38-ad065d383c60.png)  
 2. Go to the PKHeX [Download](https://projectpokemon.org/home/files/file/1-pkhex/) page and find the matching version from the drop-down. Click to change to that version and then download it.
-    ![image](https://user-images.githubusercontent.com/30205550/216202682-e9817b65-9610-45aa-b728-eefb1613ee15.png)  
+    ![image](https://user-images.githubusercontent.com/30205550/216204626-edc79fe9-b05f-4757-ae3f-ced816a3f354.png)  
+
 3. Follow the [Standard Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#standard-installation-instructions) guide (every single step, including UNBLOCKING THE PLUGINS).
 
 ### Installation for Dummies  
