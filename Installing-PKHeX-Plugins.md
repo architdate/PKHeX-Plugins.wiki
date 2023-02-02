@@ -1,16 +1,21 @@
 ## Installing Stable Releases
 Stable builds are recommended for the vast majority of users. They are are posted on GitHub. Please note that you must install the correct stable release of PKHeX-Plugins for each stable version of PKHeX. Mismatched plugins will not work.
 
-### Updating  
-Redo the installation in a new, empty folder. Move the ``trainers`` folder from your old PKHeX directory and discard the rest.
+To update, simply redo the installation in a new, empty folder. Move the ``trainers`` folder along with any other folders from your PKHeX installation from your old PKHeX directory and discard the rest.
 
 ### Installing Older Releases  
-Older versions of PKHeX-Plugins require matching older versions of PKHeX. You can revert to older builds of PKHeX by selecting the dropdown from the [Download page on Project Pokémon](https://projectpokemon.org/home/files/file/1-pkhex/). If there is not a release of PKHeX-Plugins for the current stable version of PKHeX and a newer version is required due to game updates, then wait for a new release.
-
-![image](https://user-images.githubusercontent.com/30205550/156934446-68eea381-50b4-4b73-a69f-7cc9f692bec2.png)
+PKHeX-Plugins only works with the matching version of PKHeX. This is how you can check that the versions are the same.
+1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file.
+    ![image](https://user-images.githubusercontent.com/30205550/216202504-930626f0-7572-4ea3-8b38-ad065d383c60.png)  
+2. Go to the PKHeX [Download](https://projectpokemon.org/home/files/file/1-pkhex/) page and find the matching version from the drop-down. Click to change to that version and then download it.
+    ![image](https://user-images.githubusercontent.com/30205550/216202682-e9817b65-9610-45aa-b728-eefb1613ee15.png)  
+3. Follow the [Standard Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#standard-installation-instructions) guide (every single step, including UNBLOCKING THE PLUGINS).
 
 ### Installation for Dummies  
-This installation method simply requires you to download an exe and run it. This will not work unless the latest stable PKHeX and latest stable PKHeX-Plugins are compatible. If you still cannot get this to work, follow the Standard Installation Instructions.
+This installation method simply requires you to download an exe and run it.  
+- If you still cannot get this to work and both latest versions are the same, follow the [Standard Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#standard-installation-instructions).  
+- If PKHeX-Plugins is not yet available, [install an older release](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#installing-older-releases).  
+
 1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
 ![](https://user-images.githubusercontent.com/30205550/95658946-a3fc3180-0ae3-11eb-9d92-194effaf8712.png)
 
@@ -31,6 +36,13 @@ These are the installation instructions for manually installing the plugins.
 
 1. **VERY IMPORTANT. DO NOT SKIP THIS STEP.** Right click the PKHeX-Plugins zip file, click "Properties", and select to Unblock.  
 ![](https://user-images.githubusercontent.com/30205550/94996014-a6044480-0567-11eb-88d4-3e99386961c7.gif)
+
+    Because this is the reason most people fail to install the plugins:  
+    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
+    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
+    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
+    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
+    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
 
 1. Extract the `dll` files from the PKHeX-Plugins zip file and put them in the `plugins` folder. The `pdb` files can be safely ignored. You can delete the PKHeX-Plugins zip and extracted folder afterwards.  
 ![](https://user-images.githubusercontent.com/30205550/94996385-098f7180-056a-11eb-94fc-c06d6695bd41.gif)
