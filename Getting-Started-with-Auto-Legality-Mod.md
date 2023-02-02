@@ -29,3 +29,6 @@ There are several ways to import a Showdown set into ALM. If you are importing o
 This option is more difficult to use than Importing Showdown Sets. It looks at the basic information entered for the active Pokémon in the left sidebar and then fills in extra information to make it legal.  This option can be found via `Tools > Auto-Legality Mod > Legalize Active Pokémon`. The characteristics that must be legal before you start are the same as those for Importing Showdown Sets.  
 - Holding `Ctrl` while clicking this option will try to legalize everything in the active box.
 - Holding `Ctrl + Shift` while clicking this option will try to legalize all boxes.
+
+## My set is still not working!    
+If your set is legal on Pokémon Showdown and still does not import, visit the [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) section to learn how to get more help.
