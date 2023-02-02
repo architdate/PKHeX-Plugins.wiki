@@ -3,7 +3,7 @@ Stable builds are recommended for the vast majority of users. They are are poste
 
 To update, simply redo the installation in a new, empty folder. Move the ``trainers`` folder along with any other folders from your PKHeX installation from your old PKHeX directory and discard the rest.
 
-### Automatic Installation for Dummies (only if latest release matches latest PKHeX)  
+### Automatic Installation (only if latest release matches latest PKHeX)  
 This installation method simply requires you to download an exe and run it.  
 - If you still cannot get this to work and both latest versions are the same, follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins/_edit#manual-installation).  
 - If PKHeX-Plugins is not yet available, [install an older release](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#installing-older-releases-or-if-automatic-installation-does-not-work).  
