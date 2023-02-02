@@ -1,9 +1,3 @@
-## Export QR Codes  
-This is a Gen 6 and Gen 7 exclusive feature. The Switch does not have a camera to make use of exported QR codes. This feature exports a whole box into QR codes that can be used by QR scanners to generate a Pokémon!
-
-**Examples where this can be useful:**
-[SMPatcher by SciresM](https://github.com/SciresM/SMPatcher/releases)
-
 ## Export Box to ALM Showdown Template  
 Exports all Pokémon from the current box using ALM's Showdown template. This includes the standard Showdown set data as well as extra information for `Ball:`, `Language:`, `OT:`, `TID:`, `SID:`, and `OTGender:`.  These templates can then be shared with other users and others applications. They can also be used on Pokémon Showdown, which ignores the extra fields.
 
