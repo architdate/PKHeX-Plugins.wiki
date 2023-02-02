@@ -24,7 +24,7 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
     ![image](https://user-images.githubusercontent.com/30205550/216208298-31595015-23ab-43fa-ad71-413c10854349.png)  
 
 
-3. Follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation) guide (every single step, including UNBLOCKING THE PLUGINS).
+3. Follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation) guide from step #3 onward.
 
 ### Manual Installation  
 These are the installation instructions for manually installing the plugins.  
