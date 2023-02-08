@@ -34,7 +34,7 @@ This occurs when LiveHeX is unable to detect your game version. This usually hap
 - A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 
 **I am seeing red boxes when I connect with LiveHex.**  
-- On Switch, this means your RAM is displaced due to cheats, mods, or programs ilke CaptureSight and Tesla. See the issue above for the solution.
+- On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. See the issue above for the solution.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
 
 **I connect without any errors, and I see completely blank boxes.**  
