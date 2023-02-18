@@ -23,3 +23,9 @@ Trainer data is game version specific. **You must add Pokémon from every game w
 
 Your `trainers` folder should only contain Pokemon files. An example `trainers` folder is shown here!
 ![trainers folder](https://i.imgur.com/A4sl7Hd.png)
+
+### I am still getting the default PKHeX OT!  
+If you did not add a trainer file for every single game, this is likely because Auto-Legality Mod has chosen a game where you didn't provide any trainer information.
+1. Look at the Met tab for the Origin Game to see which game is missing a trainer.
+2. Go back to [Step 2](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data#overview-and-setup) to add a trainer for that game.
+   - Alternatively, use `Settings > PrioritizeGame` to target the game for which you have trainer data. This can still fail, however, if the Pokémon you are legalizing does not have a valid encounter in the game you targeted and the plugin has to choose another game.
