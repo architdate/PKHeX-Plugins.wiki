@@ -30,3 +30,5 @@ If you did not add a trainer file for every single game, this is likely because 
    ![image](https://user-images.githubusercontent.com/30205550/219877408-524b5bfb-1074-470f-9380-b9937d62307b.png)
 2. Go back to [Step 2](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data#overview-and-setup) to add a trainer for that game.
    - Alternatively, use `Settings > PrioritizeGame` to target the game for which you have trainer data. This can still fail if the Pokémon you are legalizing does not have a valid encounter in the game you targeted and the plugin has to choose another game.
+
+If this started happening on the [23.01.30 release](https://github.com/architdate/PKHeX-Plugins/releases/tag/23.01.30), this is a known issue with stable PKHeX. You can work around this by following the manual installation guide for the [PKHeX Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) until it's fixed.
