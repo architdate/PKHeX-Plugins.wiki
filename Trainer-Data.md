@@ -29,4 +29,4 @@ If you did not add a trainer file for every single game, this is likely because 
 1. Look at the Met tab for the Origin Game to see which game is missing a trainer.  
    ![image](https://user-images.githubusercontent.com/30205550/219877408-524b5bfb-1074-470f-9380-b9937d62307b.png)
 2. Go back to [Step 2](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data#overview-and-setup) to add a trainer for that game.
-   - Alternatively, use `Settings > PrioritizeGame` to target the game for which you have trainer data. This can still fail, however, if the Pokémon you are legalizing does not have a valid encounter in the game you targeted and the plugin has to choose another game.
+   - Alternatively, use `Settings > PrioritizeGame` to target the game for which you have trainer data. This can still fail if the Pokémon you are legalizing does not have a valid encounter in the game you targeted and the plugin has to choose another game.
