@@ -1,6 +1,13 @@
 Once you have completed the [Basic Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins), you can optionally choose to set custom Trainer Data. This data is used when Auto-Legality Mod legalizes or imports sets and does not affect base PKHeX behavior.
 
-**Please read the ENTIRE page. If you only have one file in your `trainers` folder, do not ask for help saying it did not work.**
+**Please read the ENTIRE page. You should not have a single pkm file in the `trainers` folder.**  
+
+**YOU NEED TRAINER DATA FOR EVERY GAME THAT CAN TRANSFER POKEMON INTO YOUR CURRENT GAME.**  
+**YOU NEED TRAINER DATA FOR EVERY GAME THAT CAN TRANSFER POKEMON INTO YOUR CURRENT GAME.**  
+**YOU NEED TRAINER DATA FOR EVERY GAME THAT CAN TRANSFER POKEMON INTO YOUR CURRENT GAME.**  
+
+For example:  
+If you are generating in Pokémon Ultra Sun, then you need to have Trainer Data for every game from gen 1 to gen 7. Pokémon from all of these games can be transferred to Ultra Sun, so if the mod picks any of these games, it will use "PKHeX" if you did not provide any trainer data.
 
 ## Overview and Setup  
 Trainer data (TID, SID, OT, Gender) can be customized with the following steps:
