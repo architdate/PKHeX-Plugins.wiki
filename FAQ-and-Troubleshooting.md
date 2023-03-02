@@ -30,6 +30,7 @@ Auto-Legality Mod does not create legal sets for you; it takes the bare minimum 
 
 This occurs when LiveHeX is unable to detect your game version. This usually happens if:
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
+- You are running mismatched plugins. Please check that the version number matches PKHeX's release number.
 - You have cheats/mods or something else causing RAM shift active. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 - A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 
