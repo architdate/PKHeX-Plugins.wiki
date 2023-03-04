@@ -68,4 +68,4 @@ You need to disable "Read on Changed Box" so changing the box does not erase the
 ## I have read all of this, but nothing is working.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/architdate/PKHeX-Plugins#support-server).
 - Ask any PKHeX-Plugins questions in **#alm-livehex-help**. You can unlock access to this channel by reading very carefully. Asking for help in this channel is a confirmation that you know what is on this page. Please state what you have already tried from the Wiki.
-    * The unlock word is `world` but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `hawks`, you would type `!unlock hawks`.)
+    * The unlock word is `widget` but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `cherry`, you would type `!unlock cherry`.)
