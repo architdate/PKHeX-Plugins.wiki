@@ -14,10 +14,13 @@ This installation method simply requires you to download an exe and run it. If y
 1. Double-click `almsetup_stable.exe`. Allow the program to run.
 1. This should install stable PKHeX-Plugins properly and complete all other tasks required.
 
+[Here is a video of the above 4 steps if it is still confusing.](https://user-images.githubusercontent.com/30205550/227678351-78c8f80b-9233-4942-8a95-0bf849322458.gif) **Essentially, you are downloading a file and double-clicking it.**  
+
+
 ### Manual Installation or Installing Older Releases  
 These are the installation instructions for manually installing the plugins.  
 PKHeX-Plugins only works with the matching version of PKHeX. This is how you can check that the versions are the same.
-1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file. Do not download the source code.
+1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file. Do not download the source code.  
     ![image](https://user-images.githubusercontent.com/30205550/216202504-930626f0-7572-4ea3-8b38-ad065d383c60.png)  
 1. Go to the PKHeX [Download](https://projectpokemon.org/home/files/file/1-pkhex/) page and find the matching version.
     - The regular Download button on the top right will give you the latest version.
