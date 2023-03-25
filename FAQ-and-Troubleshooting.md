@@ -18,15 +18,19 @@ Make sure that you have unblocked both DLLs and your folder is in a location whe
 
 **I have to open and close PKHeX multiple times to get the plugins to load.**  
 Go into `PKHeX > Options > Settings` and change `Startup > PluginLoadMethod` to `LoadFile`.  
-![image](https://user-images.githubusercontent.com/30205550/144105648-9b4d61e3-9c9b-4800-9fd5-06d80a874fe7.png)
+![image](https://user-images.githubusercontent.com/30205550/227679187-44d5fc42-7ae5-4f10-87d4-89d769d63a1f.png)
 
 **"Legalize Active Pokémon" is not working.**  
 Auto-Legality Mod does not create legal sets for you; it takes the bare minimum information from a Showdown set and adds extra game data to make the Pokémon legal in game. This means that you must ensure that the Pokémon you are trying to legalize has appropriate basic information. Recommendation is to start with Import Showdown Set first by following the [Getting Started with Auto-Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod) page.
 
+**When I try to legalize a shiny Pokémon in Gen 3-4, it is changing the SID.**  
+**When I try to legalize a Pokémon in Gen 3, 4, 8, or 9, it is not giving me the IVs I requested.**  
+Your Pokémon likely has specific PIDIV requirements. Refer to the section on [Generating](https://github.com/architdate/PKHeX-Plugins/wiki/How-does-Auto-Legality-Mod-(ALM)-work%3F#generating) to learn how this works.
+
 **I am getting an error saying "An item with the same key has already been added" when I connect.**  
 **I am getting bad reads and the top of the window says "Forced" for the game version.**  
-    ![image](https://user-images.githubusercontent.com/30205550/216389538-02eae075-8f02-4f90-ae91-0f2360fd34bf.png)  
-    Example of what happens when connecting to Scarlet/Violet while the blank save file is set as SWSH.
+    ![image](https://user-images.githubusercontent.com/30205550/227679349-dd27a21d-506b-4c88-93a9-6ab3ed6f8e86.png)  
+    Example of what happens when connecting to Scarlet/Violet while the blank save file is set as BDSP.
 
 This occurs when LiveHeX is unable to detect your game version. This usually happens if:
 - You are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save).
@@ -46,9 +50,6 @@ You cannot have "OneDrive" in the path where your files exist. The current path 
 
 Move your files somewhere else, or look up how to disable OneDrive. [Here is an example guide.](https://www.thewindowsclub.com/how-to-remove-a-folder-from-onedrive)  
     ![image](https://user-images.githubusercontent.com/30205550/216226152-bcba90ca-d70b-440c-8605-96c01e672b64.png)  
-
-**I am having an error like "Field not found" or "Method not found" every time I try to legalize or generate a Pokémon.**  
-Your PKHeX and PKHeX-Plugins are mismatched. Please ensure that you are on the correct, matching stable builds. Refer to the [Installing Older Releases](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#installing-older-releases-or-if-automatic-installation-does-not-work) section on the installation page.
 
 **I can't legalize a newly released Pokémon.**  
 The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundled into stable releases.
