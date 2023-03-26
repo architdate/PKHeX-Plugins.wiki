@@ -30,16 +30,6 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 1. Create a new folder named `plugins` in the same directory as `PKHeX.exe`.  
 ![](https://user-images.githubusercontent.com/30205550/94995896-e57e6100-0566-11eb-9d99-04ead93a0aa6.gif)
 
-1. **VERY IMPORTANT. DO NOT SKIP THIS STEP.** Right click the PKHeX-Plugins zip file, click "Properties", and select to Unblock.  
-![](https://user-images.githubusercontent.com/30205550/94996014-a6044480-0567-11eb-88d4-3e99386961c7.gif)
-
-    Because this is the reason most people fail to install the plugins:  
-    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
-    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
-    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
-    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
-    **MAKE SURE TO UNBLOCK THE PLUGINS.**  
-
 1. Extract the `dll` files from the PKHeX-Plugins zip file and put them in the `plugins` folder. The `pdb` files can be safely ignored. You can delete the PKHeX-Plugins zip and extracted folder afterwards.  
 ![](https://user-images.githubusercontent.com/30205550/94996385-098f7180-056a-11eb-94fc-c06d6695bd41.gif)
 
@@ -48,7 +38,6 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 
 1. You may optionally choose to set up custom [Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data).
 
-[Here is a video of the above steps if it is still confusing.](https://user-images.githubusercontent.com/30205550/227789480-0e3894ed-f341-46a4-82a8-a106bffb5060.gif) This video simply renames the extracted archive to the `plugins` folder, and moves it into the extracted PKHeX folder.
 
 ## Installing Bleeding Edge Releases
 **This is for testing new features only. NOT RECOMMENDED FOR GENERAL USE. DO NOT PROCEED UNLESS YOU ARE WILLING TO ACCEPT ERRORS.** Revert to stable builds if problems arise.
