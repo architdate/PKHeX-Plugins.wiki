@@ -48,6 +48,8 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 
 1. You may optionally choose to set up custom [Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data).
 
+[Here is a video of the above steps if it is still confusing.](https://user-images.githubusercontent.com/30205550/227789480-0e3894ed-f341-46a4-82a8-a106bffb5060.gif) This video simply renames the extracted archive to the `plugins` folder, and moves it into the extracted PKHeX folder.
+
 ## Installing Bleeding Edge Releases
 **This is for testing new features only. NOT RECOMMENDED FOR GENERAL USE. DO NOT PROCEED UNLESS YOU ARE WILLING TO ACCEPT ERRORS.** Revert to stable builds if problems arise.
 1. To test PKHeX-Plugins on the latest commit, you must build the plugins yourself. If you do not know how to do this, this is likely not the release for you.
