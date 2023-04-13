@@ -38,6 +38,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
     - Copy Address: Copies the heap address that the pointer resolves to. Hold `ctrl` and click to get absolute, heap, and heap base addresses.
     - Edit RAM: Opens a window to edit the RAM at the specified pointer. This uses the `Size` setting from the RAM Editor section. This window also allows for automatically refreshing the bytes at the address of interest.
     - Read Pointer: `Size` needs to be set to the size of a Pokémon. Attempts to read the pointer for a Pokémon and loads it into the editing panel of PKHeX if it exists.
+    - Prefix this field with `[key] ` followed by a hex value to read the value of a save block key in Scarlet/Violet. For example, `[key] 708D1511` will read the value of the KCoordinates save block. This feature is read-only, and since it reads from the save blocks, the value may not be updated until a manual save occurs in game.
 - **RAM Config**: Tells LiveHeX to treat the addresses as heap, main, or absolute addresses. For example, setting this to Absolute allows the "RAM Editor" section to read addresses as if they are absolute rather than relative to heap.
 - **Block Editor**: Works the same as PKHeX's block editor, except on select blocks such as Raids, Items, and Pokédex.
 
