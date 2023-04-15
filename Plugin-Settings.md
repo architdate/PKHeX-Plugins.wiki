@@ -6,6 +6,7 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 ### Connection  
 - **LatestIP**: Stores the last IP used by LiveHeX.
 - **USBBotBasePreferred**: Allows LiveHeX to use USB-Botbase instead of sys-botbase.
+- **UseCachedPointers**: If set to "true", Pointer Lookup (pointer reads and block key reads) will cache resolved pointer offsets. Do not enable this unless you are certain that your pointer reads do not change during game operation, or else you may be reading/writing data at incorrect locations.
 
 ### Customization  
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
@@ -28,6 +29,7 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 - **SetShiny**: Try to generate Living Dex Pokémon as shiny if possible.
 
 ### Miscellaneous  
+- **AllowMismatch**: If enabled, allows version mismatches between PKHeX and PKHeX-Plugins. Resets to warn again after each PKHeX.Core update.
 - **GPSSBaseURL**: Base URL for GPSS features.
 - **PromptForSmogonImport**: Used for `Generate Smogon Sets`. If set to true, ALM will ask for approval for each set before attempting to generate it.
 - **UseCompetitiveMarkings** / **UseMarkings**: If **UseMarkings** is enabled, markings will be applied when applicable for the Pokémon's IVs. These do not take Hyper Training into account and should not be confused with [Marks](https://bulbapedia.bulbagarden.net/wiki/Mark). 
