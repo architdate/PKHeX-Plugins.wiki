@@ -6,7 +6,7 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 ### Connection  
 - **LatestIP**: Stores the last IP used by LiveHeX.
 - **USBBotBasePreferred**: Allows LiveHeX to use USB-Botbase instead of sys-botbase.
-- **UseCachedPointers**: If set to "true", Pointer Lookup (pointer reads and block key reads) will cache resolved pointer offsets. Do not enable this unless you are certain that your pointer reads do not change during game operation, or else you may be reading/writing data at incorrect locations.
+- **UseCachedPointers**: If set to "true", Pointer Lookup (pointer reads and block key reads) will cache resolved pointer offsets, which makes them faster to access for later reads. Do not enable this unless you are certain that your pointer reads do not change during game operation, or else you may be reading/writing data at incorrect locations.
 
 ### Customization  
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
