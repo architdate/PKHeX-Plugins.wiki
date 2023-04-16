@@ -1,9 +1,9 @@
-## Installing Stable Releases
+# Installing Stable Releases
 Stable builds are recommended for the vast majority of users. They are are posted on GitHub. Please note that you must install the correct stable release of PKHeX-Plugins for each stable version of PKHeX. Mismatched plugins will not work.
 
 To update, simply redo the installation in a new, empty folder. Move the ``trainers`` folder along with any other folders from your PKHeX installation from your old PKHeX directory and discard the rest.
 
-### Automatic Installation (only if latest release matches latest PKHeX)  
+## Automatic Installation (only if latest release matches latest PKHeX)  
 This installation method simply requires you to download an exe and run it. If you still cannot get this to work or if both latest versions are not the same, follow the [Manual Installation](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation-or-installing-older-releases).  
 
 1. Download the `almsetup_stable.exe` executable from the [Releases page](https://github.com/architdate/PKHeX-Plugins/releases). Do not download the source code.  
@@ -17,7 +17,7 @@ This installation method simply requires you to download an exe and run it. If y
 [Here is a video of the above 4 steps if it is still confusing.](https://user-images.githubusercontent.com/30205550/227678351-78c8f80b-9233-4942-8a95-0bf849322458.gif) **Essentially, you are downloading a file and double-clicking it.**  
 
 
-### Manual Installation or Installing Older Releases  
+## Manual Installation or Installing Older Releases  
 These are the installation instructions for manually installing the plugins.  
 PKHeX-Plugins only works with the matching version of PKHeX. This is how you can check that the versions are the same.
 1. Go to the PKHeX-Plugins [Releases](https://github.com/architdate/PKHeX-Plugins/releases) page and find the release you want to install. The red box highlights the version. Download the `PKHeX-Plugins.zip` file. Do not download the source code.  
@@ -40,10 +40,10 @@ PKHeX-Plugins only works with the matching version of PKHeX. This is how you can
 1. You may optionally choose to set up custom [Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data).
 
 
-## Installing Bleeding Edge Releases
+# Installing Bleeding Edge Releases
 **This is for testing new features only. NOT RECOMMENDED FOR GENERAL USE. DO NOT PROCEED UNLESS YOU ARE WILLING TO ACCEPT ERRORS.** Revert to stable builds if problems arise.
 1. To test PKHeX-Plugins on the latest commit, you must [build the plugins yourself](https://github.com/architdate/PKHeX-Plugins#building). If you do not know how to do this, this is likely not the version for you.
 1. Bleeding Edge PKHeX-Plugins should be paired with the [Development Build](https://projectpokemon.org/home/files/file/2445-pkhex-development-build/) of PKHeX.
 
-## More Help  
-If you have followed everything on this page and still cannot get your installation to work, visit the [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) for more help.
+# More Help  
+If you have followed everything on this page and still cannot get your installation to work, visit [Troubleshooting](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting#troubleshooting) for more help.
