@@ -14,7 +14,7 @@ Stable builds are recommended for most users. Bleeding edge builds are only for 
 ## Troubleshooting
 **PKHeX doesn't open after installing the plugins.**  
 **PKHeX opens but the icon is not blue.**  
-Make sure that you have unblocked both DLLs and your folder is in a location where you have access (not OneDrive or any system folder). The version of the plugins must be the same date as the PKHeX release version. Older versions of PKHeX can be downoaded from "See Changelog" on the [PKHeX download page](https://projectpokemon.org/home/files/file/1-pkhex). Go back to [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) if you do not know how to install.
+Make sure your folder is in a location where you have access (not OneDrive or any system folder). The version of the plugins must be the same date as the PKHeX release version. Older versions of PKHeX can be downoaded from "See Changelog" on the [PKHeX download page](https://projectpokemon.org/home/files/file/1-pkhex). Go back to [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins) if you do not know how to install.
 
 **I have to open and close PKHeX multiple times to get the plugins to load.**  
 Go into `PKHeX > Options > Settings` and change `Startup > PluginLoadMethod` to `LoadFile`.  
