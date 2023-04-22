@@ -42,7 +42,10 @@ This is happening because you are running the plugins from the wrong blank save 
 ![image](https://user-images.githubusercontent.com/30205550/233807750-41d77bcf-1301-4527-8b6f-c861a7e944cf.png)  
 Example of an error when connecting to LGPE on version 1.0.0, which is unsupported.  
 
-If the latest version of the game is supported, you need to update your game. If the latest version is not supported, be patient and wait for the program to be updated to support it.
+- If the latest version of the game is supported, and you are not on the latest version of the game, you need to update your game. Close the game and press `+` while hovered over the icon, then select `Software Update`.
+    * For example, you are on Scarlet version 1.0.0 and PKHeX-Plugins only supports 1.0.1 onward.
+- If the latest version is not supported, be patient and wait for the program to be updated to support it.
+    * For example, you are on Scarlet version 1.3.0 and PKHeX-Plugins only supports up to 1.2.0. In this case, the plugins need to be updated to support 1.3.0.
 
 ### **PKHeX-Plugins is telling me that the plugins version does not match the PKHeX version.**  
 ![image](https://user-images.githubusercontent.com/30205550/233808360-755ae697-f49f-4ccd-8536-4b1f25e12cc7.png)  
