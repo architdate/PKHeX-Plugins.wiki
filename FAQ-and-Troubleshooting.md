@@ -45,6 +45,7 @@ Example of an error when connecting to LGPE on version 1.0.0, which is unsupport
 If the latest version of the game is supported, you need to update your game. If the latest version is not supported, be patient and wait for the program to be updated to support it.
 
 ### **PKHeX-Plugins is telling me that the plugins version does not match the PKHeX version.**  
+![image](https://user-images.githubusercontent.com/30205550/233808360-755ae697-f49f-4ccd-8536-4b1f25e12cc7.png)  
 As it says, you are running mismatched plugins. Please see the [Installation Guide](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation-or-installing-older-releases) to learn how to match the version number with PKHeX's release number. If there is no matching version for the latest PKHeX, either use an older version of PKHeX or wait for an update to PKHeX-Plugins.
 
 ### **I am seeing red boxes when I connect with LiveHex.**  
