@@ -51,6 +51,7 @@ As it says, you are running mismatched plugins. Please see the [Installation Gui
 
 ### **I am seeing red boxes when I connect with LiveHex.**  
 ![image](https://user-images.githubusercontent.com/30205550/233808204-d2986887-6ef0-4c26-a83b-e63ff8c88ab9.png)  
+- Please check first that the game you have PKHeX set to matches the one you are trying to connect to. This should be displayed at the top of PKHeX's header.
 - On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 - A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
