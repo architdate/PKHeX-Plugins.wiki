@@ -34,7 +34,8 @@ You need to follow the link to download a compatible version (usually the latest
 
 ### **PKHeX-Plugins is telling me that the detected game does not match the current save file. (The top of the window says "Forced" for the game version.)**  
 ![image](https://user-images.githubusercontent.com/30205550/233810970-9b925037-1d6b-49ef-b045-9d2f0dde99bc.png)  
-This is happening because you are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save). From the main PKHeX menu, go to `Options > Settings` and change the blank save version to match the game you are connecting to.
+- On older versions of the plugins, this can occur if you are running plugins on a game version that is unsupported.
+- This can also happen if you are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save). From the main PKHeX menu, go to `Options > Settings` and change the blank save version to match the game you are connecting to.
 
 ### **PKHeX-Plugins is telling me that the detected game version is not supported.**  
 ![image](https://user-images.githubusercontent.com/30205550/233807750-41d77bcf-1301-4527-8b6f-c861a7e944cf.png)  
