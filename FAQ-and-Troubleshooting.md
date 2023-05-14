@@ -33,9 +33,8 @@ Same as above. Your Pokémon likely has specific PIDIV requirements. Refer to th
 You need to follow the link to download a compatible version (usually the latest), install it, and reboot your Switch.
 
 ### **PKHeX-Plugins is telling me that the detected game does not match the current save file. (The top of the window says "Forced" for the game version.)**  
-![image](https://user-images.githubusercontent.com/30205550/233810970-9b925037-1d6b-49ef-b045-9d2f0dde99bc.png)  
-- On older versions of the plugins, this can occur if you are running plugins on a game version that is unsupported.
-- This can also happen if you are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save). From the main PKHeX menu, go to `Options > Settings` and change the blank save version to match the game you are connecting to.
+![image](https://github.com/architdate/PKHeX-Plugins/assets/30205550/6afc208d-1e85-451f-8647-d11f93aba0b3)  
+This happens if you are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save). From the main PKHeX menu, go to `Options > Settings` and change the blank save version to match the game you are connecting to.
 
 ### **PKHeX-Plugins is telling me that the detected game version is not supported.**  
 ![image](https://user-images.githubusercontent.com/30205550/233807750-41d77bcf-1301-4527-8b6f-c861a7e944cf.png)  
@@ -76,7 +75,7 @@ The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundl
 - Restart PKHeX afterwards.
 
 ### **When I click "Connect", the program freezes or I get an error about a connection attempt failing.**  
-![image](https://user-images.githubusercontent.com/30205550/94997847-7f4c0b00-0573-11eb-8c7a-9052f736ec6f.png)  
+![image](https://github.com/architdate/PKHeX-Plugins/assets/30205550/0c0bd1d0-c21a-4c0d-9a0e-314a7f52c10f)  
 Please carefully review the [Troubleshooting Connection Errors for sys-botbase](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting-Connection-Errors) page or [Troubleshooting Connection Errors for USB-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection#troubleshooting) depending on what you are using.
 
 ### **When I try to Generate Living Dex with LiveHex, changing the box overwrites what I had.**  
