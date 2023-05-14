@@ -18,7 +18,7 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 - Launch LiveHeXUI through ``Tools > Auto-Legality Mod > Open LiveheX``.
 - Enter your local IP address. This can be obtained by opening the Homebrew Menu and pressing Y or looking in Settings. Do not copy any other ports you see.
 - Verify the port. The default ports for sys-botbase is **6000** on Switch and the NTR is **8000** on 3DS.
-- If you choose to use USB-Botbase, follow the [setup instructions](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
+- If you choose to use usb-botbase, follow the [setup instructions](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection).
 - You can connect to any of these games as long as Wi-Fi is active.
     - For SWSH, connecting requires you to be connected to online in-game. Alternatively, you can connect at any time if ldn_mitm is installed or if you are in native LAN mode. To enter LAN mode, go to `Options` in game and use ``L + R + Left Stick (Press)``.
         - Note that the [official release of ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases) may not work for this application. [This version](https://cdn.discordapp.com/attachments/401845190605668352/1078137835179217009/sd.zip) currently works for AMS 1.5.1 for FW 16.0.1.
