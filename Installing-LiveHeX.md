@@ -5,8 +5,9 @@ LiveHeX is a feature of PKHeX-Plugins that allows live, over-the-air editing of 
 ## Requirements  
 - Using LiveHeX implies that you have CFW installed on your console. This should be fairly obvious.
 - You must complete the [basic installation of PKHeX-Plugins](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins).
-- **sys-botbase** is required for LiveHeX to communicate with the Switch.
-  - Download the latest version of ``sys-botbase.zip`` from [Releases](https://github.com/olliz0r/sys-botbase/releases/tag/v2.2) and extract the contents to the root of your SD card. Reboot your Switch afterwards.
+- **sys-botbase** or **usb-botbase** is required for LiveHeX to communicate with the Switch.
+   - **sys-botbase**: Download the latest version of ``sys-botbase.zip`` from [Releases](https://github.com/olliz0r/sys-botbase/releases/latest) and extract the contents to the root of your SD card. This connects on port 6000. Reboot your Switch afterwards.
+   - **usb-botbase**: If you are unable to maintain a stable Wi-Fi connection, consider [usb-botbase](https://github.com/kwsch/SysBot.NET/wiki/Configuring-a-new-USB-Connection) instead.
 - **NTR** is required for LiveHeX to communicate with the 3DS.
   - Follow installation instructions for [BootNTR Selector](https://github.com/Nanquitas/BootNTR/releases) and pick the newest option. You may need to use the workaround with Luma3DS 3GX Loader build until a proper release.
   - Make sure you press `X + Y` and select `Enable Debugger`. You can also enable the debugger through Rosalina by pressing `L + DDOWN + SELECT` and go to `Debugger options... > Enable debugger`.
