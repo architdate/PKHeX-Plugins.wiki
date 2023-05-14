@@ -52,13 +52,14 @@ As it says, you are running mismatched plugins. Please see the [Installation Gui
 
 ### **I am seeing red boxes when I connect with LiveHex.**  
 ![image](https://user-images.githubusercontent.com/30205550/233808204-d2986887-6ef0-4c26-a83b-e63ff8c88ab9.png)  
-- Please check first that the game you have PKHeX set to matches the one you are trying to connect to. This should be displayed at the top of PKHeX's header.
+- Please check first that the game you have PKHeX set to matches the one you are trying to connect to. This should be displayed at the top of PKHeX's header. You should have gotten a warning if the game or version does not match.
 - On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
 - A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
 
-### **I connect without any errors, and I see completely blank boxes.**  
-This can be due to the same problem as what causes red boxes, but can additionally occur if your console and computer are on different bands of a dual-banded router. Put them both on the same band, and if one does not work, try the other band. If you see "Forced" version, follow the instructions for that problem instead.
+### **I see completely blank boxes and I know they are not blank.**  
+- This can be due to the same problem as what causes red boxes, but can additionally occur if your console and computer are on different bands of a dual-banded router. Put them both on the same band, and if one does not work, try the other band.
+- If you see "Forced" version, you should have gotten an error about the game or version not matching. Follow the instructions for the error.
 
 ### **I cannot use the automatic installation because it says my files are in OneDrive.**  
 You cannot have "OneDrive" in the path where your files exist. The current path will appear at the top of the window when you attempt the automatic installation.  
