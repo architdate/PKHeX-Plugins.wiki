@@ -49,7 +49,7 @@ Example of an error when connecting to LGPE on version 1.0.0, which is unsupport
 ![image](https://user-images.githubusercontent.com/30205550/233808360-755ae697-f49f-4ccd-8536-4b1f25e12cc7.png)  
 As it says, you are running mismatched plugins. Please see the [Installation Guide](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation-or-installing-older-releases) to learn how to match the version number with PKHeX's release number. If there is no matching version for the latest PKHeX, either use an older version of PKHeX or wait for an update to PKHeX-Plugins.
 
-### **I am seeing red boxes when I connect with LiveHex.**  
+### **I am seeing red boxes or Poké Ball icons when I connect with LiveHex.**  
 ![image](https://user-images.githubusercontent.com/30205550/233808204-d2986887-6ef0-4c26-a83b-e63ff8c88ab9.png)  
 - Please check first that the game you have PKHeX set to matches the one you are trying to connect to. This should be displayed at the top of PKHeX's header. You should have gotten a warning if the game or version does not match.
 - On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
