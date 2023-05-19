@@ -56,6 +56,10 @@ As it says, you are running mismatched plugins. Please see the [Installation Gui
 - A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
 
+### **I am getting an error about "An item with the same key has already been added".**  
+![image](https://github.com/architdate/PKHeX-Plugins/assets/30205550/41762bcf-6ea3-4cfa-95a9-3e29abdbbeae)  
+This is the same problem as the one above for red boxes and Poké Ball icons, and tends to happen with BDSP. Follow those instructions.
+
 ### **I see completely blank boxes and I know they are not blank.**  
 - This can be due to the same problem as what causes red boxes, but can additionally occur if your console and computer are on different bands of a dual-banded router. Put them both on the same band, and if one does not work, try the other band.
 - If you see "Forced" version, you should have gotten an error about the game or version not matching. Follow the instructions for the error.
