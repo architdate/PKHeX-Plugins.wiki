@@ -8,6 +8,9 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 - **USBBotBasePreferred**: Allows LiveHeX to use USB-Botbase instead of sys-botbase.
 - **UseCachedPointers**: If set to "true", Pointer Lookup (pointer reads and block key reads) will cache resolved pointer offsets, which makes them faster to access for later reads. Do not enable this unless you are certain that your pointer reads do not change during game operation, or else you may be reading/writing data at incorrect locations.
 
+### Development  
+- **EnableDevMode**: DEVELOPERS ONLY. This setting ignores version mismatch errors between PKHeX.Core and Auto-Legality Mod, and skips Switch connection checks for correct game, correct versions, and correct sys-botbase. This should only be used if you understand what you have chosen to ignore; you may cause bad behavior in-game by writing into unknown RAM if you continue using this normally without understanding what you have done.
+
 ### Customization  
 - **ForceSpecifiedBall**: Attempts to use `Ball:` to specify the Poké Ball if legal.
 - **PrioritizeGame** / **PrioritizeGameVersion**:
