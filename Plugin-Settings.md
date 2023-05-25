@@ -38,4 +38,7 @@ These can be accessed under `Tools > Auto-Legality Mod > Plugin Settings`.
 
 ### Trainer Data  
 - **AllowTrainerOverride**: Accepts `OT:`, `TID:`, `SID:`, and `OTGender:` as additional elements of a Showdown set. These may not be preserved if it is not possible for legality.
+- **DefaultOT**: Default OT name to use while generating Pokémon if no trainer data is found.
+- **DefaultTID16**/**DefaultSID16**: Default 5 digit TID and SID to use while generating Pokémon if no trainer data is found.
+    - Refer to [this image](https://github.com/kwsch/SysBot.NET/wiki/Legality#custom-trainer-data) to learn how to find these values; you should not be entering a 6 digit TID if you did this correctly.
 - **UseTrainerData**: Enables use of custom trainer data. See the [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data) page for how to set this up.
