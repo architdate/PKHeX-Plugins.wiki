@@ -11,7 +11,7 @@
 * [Using Custom Trainer Data](https://github.com/architdate/PKHeX-Plugins/wiki/Trainer-Data)
 * [Plugin Settings](https://github.com/architdate/PKHeX-Plugins/wiki/Plugin-Settings)
 
-**Features**
+**Features and Guides**
 * [Getting Started with Auto-Legality Mod](https://github.com/architdate/PKHeX-Plugins/wiki/Getting-Started-with-Auto-Legality-Mod)
 * [ALM Showdown Sets for Further Customization](https://github.com/architdate/PKHeX-Plugins/wiki/ALM-Showdown-Sets)
 * [Generating a Living Dex](https://github.com/architdate/PKHeX-Plugins/wiki/Living-Dex-and-Smogon-StrategyDex-Sets#generate-living-dex)
