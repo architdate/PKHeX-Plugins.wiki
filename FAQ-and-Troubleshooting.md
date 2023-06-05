@@ -33,7 +33,7 @@ Same as above. Your Pokémon likely has specific PIDIV requirements. Refer to th
 You need to follow the link to download a compatible version (usually the latest), install it, and reboot your Switch.
 
 ### **PKHeX-Plugins is telling me that the detected game does not match the current save file. (The top of the window says "Forced" for the game version.)**  
-![image](https://github.com/architdate/PKHeX-Plugins/assets/30205550/6afc208d-1e85-451f-8647-d11f93aba0b3)  
+![sav-version](https://github.com/architdate/PKHeX-Plugins/assets/61223145/58744248-1ed9-4f1c-9019-1fc403b48984)
 This happens if you are running the plugins from the wrong blank save (e.g. trying to connect to BDSP from a SWSH save). From the main PKHeX menu, go to `Options > Settings` and change the blank save version to match the game you are connecting to.
 
 ### **PKHeX-Plugins is telling me that the detected game version is not supported.**  
@@ -49,11 +49,15 @@ Example of an error when connecting to LGPE on version 1.0.0, which is unsupport
 ![image](https://user-images.githubusercontent.com/30205550/233808360-755ae697-f49f-4ccd-8536-4b1f25e12cc7.png)  
 As it says, you are running mismatched plugins. Please see the [Installation Guide](https://github.com/architdate/PKHeX-Plugins/wiki/Installing-PKHeX-Plugins#manual-installation-or-installing-older-releases) to learn how to match the version number with PKHeX's release number. If there is no matching version for the latest PKHeX, either use an older version of PKHeX or wait for an update to PKHeX-Plugins.
 
+### **PKHeX-Plugins is telling me that a possible RAM shift is detected.**  
+![shift](https://github.com/architdate/PKHeX-Plugins/assets/61223145/13b133bd-ee7a-4bb9-a8d4-4040e0eaf036)
+- On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
+- A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
+- Also read the FAQ regarding [red boxes or Poké Ball icons](https://github.com/architdate/PKHeX-Plugins/wiki/FAQ-and-Troubleshooting/_edit#i-am-seeing-red-boxes-or-pok%C3%A9-ball-icons-when-i-connect-with-livehex).
+
 ### **I am seeing red boxes or Poké Ball icons when I connect with LiveHex.**  
 ![image](https://github.com/architdate/PKHeX-Plugins/assets/30205550/7715e9b7-85a0-47aa-8288-14523a5bc02c)  
 - Please check first that the game you have PKHeX set to matches the one you are trying to connect to. This should be displayed at the top of PKHeX's header. You should have gotten a warning if the game or version does not match.
-- On Switch, this means your RAM is displaced due to cheats, mods, or programs like CaptureSight and Tesla. This is usually because of Edizon's cheat engine (even if no cheats are loaded), Tesla, Capturesight, or layeredFS / game mods. It is suggested that you remove these programs and reboot if you are still having problems, but you can temporarily disable all Atmosphère cheats by holding L while booting up the game.
-- A quick fix for extra things running on your Switch that are interfering is to remove everything from the `atmosphere/contents` folder except for sys-botbase (and ldn_mitm for SWSH), and reboot to see if it works. Then add things back until it breaks.
 - On 3DS, this may simply be because NTR is sluggish. Change the box back and forth until the problem resolves.
 
 ### **I am getting an error about "An item with the same key has already been added".**  
@@ -68,7 +72,7 @@ This is the same problem as the one above for red boxes and Poké Ball icons, an
 You cannot have "OneDrive" in the path where your files exist. The current path will appear at the top of the window when you attempt the automatic installation.  
 
 Move your files somewhere else, or look up how to disable OneDrive. [Here is an example guide.](https://www.thewindowsclub.com/how-to-remove-a-folder-from-onedrive)  
-    ![image](https://user-images.githubusercontent.com/30205550/216226152-bcba90ca-d70b-440c-8605-96c01e672b64.png)  
+![image](https://user-images.githubusercontent.com/30205550/216226152-bcba90ca-d70b-440c-8605-96c01e672b64.png)  
 
 ### **I can't legalize a newly released Pokémon.**  
 The Pokémon must first be legal in base PKHeX. Normally, Wonder Cards are bundled into stable releases.
