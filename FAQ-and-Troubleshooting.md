@@ -90,4 +90,4 @@ Please carefully review the [Troubleshooting Connection Errors for sys-botbase](
 You need to disable "Read on Changed Box" so changing the box does not erase the currently loaded mons. Every box must be written individually.
 
 # I have read all of this, but nothing is working.  
-- If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/architdate/PKHeX-Plugins#support-server).
+- If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/santacrab2/PKHeX-Plugins#support-server).
