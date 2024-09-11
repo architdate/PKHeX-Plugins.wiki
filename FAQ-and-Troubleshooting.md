@@ -91,6 +91,3 @@ You need to disable "Read on Changed Box" so changing the box does not erase the
 
 # I have read all of this, but nothing is working.  
 - If these still don't resolve your issue, come to the ALM Discord linked on the repository's [main page](https://github.com/architdate/PKHeX-Plugins#support-server).
-- Ask any PKHeX-Plugins questions in **#alm-livehex-help**. You can unlock access to this channel by reading very carefully. Asking for help in this channel is a confirmation that you know what is on this page. Please state what you have already tried from the Wiki.
-    * The unlock word is `peony` but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `cherry`, you would type `!unlock cherry`.)
-- Do **not** ask any PKHeX-Plugins (Auto-Legality Mod or LiveHeX) questions in **#general-pkhex** or any other channel besides the help channel. You will be warned for not reading the Wiki.
