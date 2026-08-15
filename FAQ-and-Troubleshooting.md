@@ -90,8 +90,6 @@ Please carefully review the [Troubleshooting Connection Errors for sys-botbase](
 You need to disable "Read on Changed Box" so changing the box does not erase the currently loaded mons. Every box must be written individually.
 
 # I have read all of this, but nothing is working.  
-- If these still don't resolve your issue, please visit the ALM Discord linked on this repository's readme.
-- If asking for help in the PKHeX-Plugins Discord server, ask any PKHeX-Plugins questions in **#alm-livehex-help**. You can unlock access to this channel by reading very carefully. Asking for help in this channel is a confirmation that you know what is on this page. Please state what you have already tried from the Wiki.
-    * The unlock word is `peony` but spelled backwards. Use the `!unlock` command in the **#bot-testing** channel with the secret word to gain access. (e.g. If you think the secret word is `cherry`, you would type `!unlock cherry`.)
+- If these still don't resolve your issue, please visit the ALM Discord that you are attempting to use (hint: not this repo).
 - Do **not** ask any PKHeX-Plugins (Auto-Legality Mod or LiveHeX) questions in **#general-pkhex** or any other channel besides the help channel. You will be warned for not reading the Wiki.
 - If you are using a plugin that was posted on another repository (fork, or entirely different plugin), please ask in whatever support server is offered for that plugin. Support servers are not intended to support plugins from other developers, so please ensure you are asking in a place where support for what you are trying to use is offered.
